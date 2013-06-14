@@ -1,24 +1,24 @@
 The SEV is a sleep analysis tool.  It is written in MATLAB and it is not for everyone.  
 
 
-# Is it for you?
+## Is it for you?
 
-## Yes
+### Yes
 You have European Data Format sleep studies.
 
 You want a platform to quickly prototype your own algorithms with some visual feedback and base code set to handle a lot of the boring housekeeping details you may find the SEV very helpful.
 
-## Maybe Yes
+### Maybe Yes
 You need a free piece of software for viewing European Data Format sleep studies and scoring some events (e.g. apneas).
 
-## Maybe not
+### Maybe not
 You are an engineer who prefers to roll your own code for automating sleep analysis algorithms or only have one or two studies to write code.
 
-## No
+### No
 You don't have MATLAB
 
 
-# Features
+## Features
 Visual interface.
 Batch processing for large datasets.
 Validated Periodic Leg Movement detection algorithms.
@@ -29,7 +29,7 @@ Power Spectral Density processing of any and all polysomnogram channels  using M
 Easy to use screen capture tools for putting into reports and manuscripts.
 Text output readily formatted for manipulation in R, Excel, or more MATLAB.
 
-# Help
+## Help
 www.stanford.edu/~hyatt4/software/sev
 
 
