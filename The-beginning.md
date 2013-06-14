@@ -1,8 +1,3 @@
-
-***
-
-# About
-
 The SEV is a sleep analysis tool.  It is written in MATLAB and it is not for everyone.  
 
 
