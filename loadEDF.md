@@ -67,10 +67,10 @@ indices which are
 
 The are then stored in numerical order in the cell variable signal
 
-`signal{1}` >is vector of LOC-M2 samples
-`signal{2}` >is ROC-M1 samples
-`signal{3}` >is C3-M2
-`signal{4}` >is ECG
+`signal{1}` is vector of LOC-M2 samples
+`signal{2}` is ROC-M1 samples
+`signal{3}` is C3-M2
+`signal{4}` is ECG
 
 The data is sampled at 100 samples per second, and the stage vector found in 
 the .SCO file corresponds to 30 second consecutive epochs.
