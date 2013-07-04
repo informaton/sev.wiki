@@ -12,7 +12,7 @@
       signals is cell array of numeric channel values for all recorded channels
       stored in the .EDF file filename.
 
-__EDF+ format is not supported in this function call
+<i>EDF+</i> format is not supported by loadEDF
 
 Examples:
 You will need to download the sleep study (*.EDF), the accompanying scored 
@@ -20,7 +20,7 @@ data file (.SCO), and the Matlab script to load them (.m).
 
 To get the data use the following commands
 
-`[hdr] = loadEDF('A0210_3 170424.EDF')`
+<pre>`[hdr] = loadEDF('A0210_3 170424.EDF')`</pre>
 
 
 hdr is a struct containing all of the header data found in the EDF file 
