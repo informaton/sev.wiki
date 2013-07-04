@@ -1,8 +1,8 @@
 == Input/Output functions ==
 
-===loadEDF===
+====loadEDF====
 Load selected channels and header information from European Data Format (.edf) files.
-<syntaxhighlight lang="cpp">
+
 function [HDR, signal] = loadEDF(filename,channels)
 //%[HDR, signal] = loadEDF(filename,channels)
 %Loads EDF files (not EDF+ format), if only one output is specified then
