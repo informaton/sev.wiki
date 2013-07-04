@@ -1,7 +1,7 @@
      [HDR, signal] = loadEDF(filename,channels)
 
      HDR = loadEDF(filename)`
-     HDR - struct containing .EDF file's header infromation 
+        HDR is a struct containing .EDF file's header infromation 
 
      [HDR, signal] = loadEDF(filename,channels)`
        filename - string name identfiying European Data Format file to load.
@@ -12,7 +12,7 @@
       signals is cell array of numeric channel values for all recorded channels
       stored in the .EDF file filename.
 
-    __EDF+ format is not supported in this function call
+    __EDF+__ format is not supported in this function call
 
 Examples:
 You will need to download the sleep study (*.EDF), the accompanying scored 
