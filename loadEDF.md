@@ -20,18 +20,18 @@ data file (.SCO), and the Matlab script to load them (.m).
 
 To get the data use the following commands
 
-<pre>`[hdr] = loadEDF('A0210_3 170424.EDF')`</pre>
+<pre>[hdr] = loadEDF('A0210_3 170424.EDF')</pre>
 
 
-hdr is a struct containing all of the header data found in the EDF file 
-(type hdr by itself to see its fields).
+<i>hdr</i> is a struct containing all of the header data found in the EDF file 
+(type `>>hdr` to see its fields).
 
-hdr.label contains the labels for each channel.  If you type hdr.label at 
+<i>hdr.label</i> contains the labels for each channel.  If you type hdr.label at 
 the matlab prompt you will see
 
-
-    hdr.label
-        ans =
+<pre>
+>>hdr.label
+  ans =
 
     LOC-M2
     ROC-M1
@@ -49,6 +49,7 @@ the matlab prompt you will see
     RIP-Sum
     Position
     SaO2
+</pre>
 
 The C3-M2 is the central EEG channel and O1-M2 is the occipital eeg.  LOC-M2 
 and ROC-M1 are the left and right EOG (eye) channels.
