@@ -1,3 +1,4 @@
+[[Category:catAPI]]
 == Input/Output functions ==
 
 ===loadEDF===
