@@ -24,7 +24,7 @@ To get the data use the following commands
 
 
 <i>hdr</i> is a struct containing all of the header data found in the EDF file 
-(type `>>hdr` to see its fields).
+(type `hdr` to see its fields).
 
 <i>hdr.label</i> contains the labels for each channel.  If you type hdr.label at 
 the matlab prompt you will see
@@ -67,17 +67,18 @@ indices which are
 
 The are then stored in numerical order in the cell variable signal
 
-`signal{1}` is vector of LOC-M2 samples
-`signal{2}` is ROC-M1 samples
-`signal{3}` is C3-M2
-`signal{4}` is ECG
+* `signal{1}` is vector of LOC-M2 samples
+* `signal{2}` is ROC-M1 samples
+* `signal{3}` is C3-M2
+* `signal{4}` is ECG
 
 The data is sampled at 100 samples per second, and the stage vector found in 
 the .SCO file corresponds to 30 second consecutive epochs.
 This equates to 3000 samples per epoch or numeric stage value per row entry 
 in the .SCO file.
 
-Scores of 7 mean the epoch had problems.
-0 = awake
-1-4 non-rem sleep stages (stages 1 through 4)
-5 = REM sleep (stage 5)
+Scores are interpreted as follows:
+* 0 = awake
+* 1-4 non-rem sleep stages (stages 1 through 4)
+* 5 = REM sleep (stage 5)
+* 7 = unknown, problematic epoch.
