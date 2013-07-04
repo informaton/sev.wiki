@@ -1,5 +1,7 @@
-[[Category:catAPI]]
+
 == Input/Output functions ==
 
 ===loadEDF===
 Load selected channels and header information from European Data Format (.edf) files.
+
+[[Category:catAPI]]
