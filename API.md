@@ -2,4 +2,4 @@
 
 #### loadEDF
 
-[Load][www.github.com] selected channels and header information from European Data Format (.edf) files.
+[Load][home] selected channels and header information from European Data Format (.edf) files.
