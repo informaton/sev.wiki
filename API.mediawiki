@@ -2,9 +2,9 @@
 
 ===loadEDF===
 Load selected channels and header information from European Data Format (.edf) files.
-<syntaxhighlight lang="matlab">
+<syntaxhighlight lang="cpp">
 function [HDR, signal] = loadEDF(filename,channels)
-%[HDR, signal] = loadEDF(filename,channels)
+//%[HDR, signal] = loadEDF(filename,channels)
 %Loads EDF files (not EDF+ format), if only one output is specified then
 %only the header information (HDR) is loaded.
 %channels is a vector of the numeric signals to be loaded.  If left blank,
