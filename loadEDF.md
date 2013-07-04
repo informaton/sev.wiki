@@ -12,7 +12,7 @@
       signals is cell array of numeric channel values for all recorded channels
       stored in the .EDF file filename.
 
-    __EDF+__ format is not supported in this function call
+__EDF+ format is not supported in this function call
 
 Examples:
 You will need to download the sleep study (*.EDF), the accompanying scored 
