@@ -30,9 +30,8 @@ hdr.label contains the labels for each channel.  If you type hdr.label at
 the matlab prompt you will see
 
 
-'>>hdr.label'
-
-'ans ='
+'hdr.label'
+    'ans ='
 
     'LOC-M2'
     'ROC-M1'
@@ -49,7 +48,7 @@ the matlab prompt you will see
     'Abd'
     'RIP-Sum'
     'Position'
-    'SaO2'`
+    'SaO2'
 
 The C3-M2 is the central EEG channel and O1-M2 is the occipital eeg.  LOC-M2 
 and ROC-M1 are the left and right EOG (eye) channels.
