@@ -1,15 +1,17 @@
 `function [HDR, signal] = loadEDF(filename,channels)`
-`HDR = loadEDF(filename)`
-      HDR - struct containing .EDF file's header infromation 
-`[HDR, signal] = loadEDF(filename,channels)`
-      filename - string name identfiying European Data Format file to load.
-      channels is a vector of the numeric signals to be loaded.  If left blank,
-      then all of the channels in the EDF will be loaded.  
-`[HDR, signal] = loadEDF(filename)`
-      signals is cell array of numeric channel values for all recorded channels
-      stored in the .EDF file filename.
 
-note: EDF+ format is not supported in this function call
+`HDR = loadEDF(filename)`
+ >HDR - struct containing .EDF file's header infromation 
+
+`[HDR, signal] = loadEDF(filename,channels)`
+ >     filename - string name identfiying European Data Format file to load.
+ >     channels is a vector of the numeric signals to be loaded.  If left blank,
+ >     then all of the channels in the EDF will be loaded.  
+`[HDR, signal] = loadEDF(filename)`
+ >     signals is cell array of numeric channel values for all recorded channels
+ >     stored in the .EDF file filename.
+
+> note: EDF+ format is not supported in this function call
 
 Examples
 You will need to download the sleep study (*.EDF), the accompanying scored 
@@ -18,8 +20,6 @@ data file (.SCO), and the Matlab script to load them (.m).
 To get the data use the following commands
 
 `[hdr] = loadEDF('A0210_3 170424.EDF')`
-or
-`[hdr] = loadHDR('A0210_3 170424.EDF')`
 
 
 hdr is a struct containing all of the header data found in the EDF file 
@@ -29,7 +29,7 @@ hdr.label contains the labels for each channel.  If you type hdr.label at
 the matlab prompt you will see
 
 
->> hdr.label
+`hdr.label
 
 ans =
 
@@ -48,13 +48,14 @@ ans =
     'Abd'
     'RIP-Sum'
     'Position'
-    'SaO2'
+    'SaO2'`
 
 The C3-M2 is the central EEG channel and O1-M2 is the occipital eeg.  LOC-M2 
 and ROC-M1 are the left and right EOG (eye) channels.
 
 To load channels as a vector form, you type
-``[hdr, signal] = loadEDF('A0210_3 170424.EDF',[1,2,3,8]);``
+
+`[hdr, signal] = loadEDF('A0210_3 170424.EDF',[1,2,3,8]);`
 
 The vector [1,2,4,8] tells the function to load the channels at these 
 indices which are
@@ -65,10 +66,10 @@ indices which are
 
 The are then stored in numerical order in the cell variable signal
 
-`signal{1}` is vector of LOC-M2 samples
-`signal{2}` is ROC-M1 samples
-`signal{3}` is C3-M2
-`signal{4}` is ECG
+`signal{1}` >is vector of LOC-M2 samples
+`signal{2}` >is ROC-M1 samples
+`signal{3}` >is C3-M2
+`signal{4}` >is ECG
 
 The data is sampled at 100 samples per second, and the stage vector found in 
 the .SCO file corresponds to 30 second consecutive epochs.
