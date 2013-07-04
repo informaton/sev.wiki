@@ -4,9 +4,9 @@
  >HDR - struct containing .EDF file's header infromation 
 
 `[HDR, signal] = loadEDF(filename,channels)`
- >     filename - string name identfiying European Data Format file to load.
- >     channels is a vector of the numeric signals to be loaded.  If left blank,
- >     then all of the channels in the EDF will be loaded.  
+ >      filename - string name identfiying European Data Format file to load.
+ >      channels is a vector of the numeric signals to be loaded.  If left blank,
+ >      then all of the channels in the EDF will be loaded.  
 `[HDR, signal] = loadEDF(filename)`
  >     signals is cell array of numeric channel values for all recorded channels
  >     stored in the .EDF file filename.
