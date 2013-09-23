@@ -15,10 +15,11 @@ Open the installer file and follow the dialog boxes.
 ## My install choices:
 * Developer Default
 * Everything checked except for Visual Studio 2008, 2010, 2012
+
 ### MySQL Server Configuration
-* * Development Machine
-* * Port number 3306
-* * No advanced options
+* Development Machine
+* Port number 3306
+* No advanced options
 
 Pick a root password and a Windows Service Name. Choose Standard System Account.
 
