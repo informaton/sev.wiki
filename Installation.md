@@ -1,4 +1,27 @@
 # Basic
+Installing mYm.
+
+Go to http://bote.wikidot.com/mysql-install
+
+Click on the link to download mYm and the Windows .msi setup file. This will be mym version 1.0.8, not the latest version.
+
+Alternatively,
+To Install MySQL on MacOSX with Matlab interface
+
+1.  D/L MySQL
+2.  D/L XCode
+3.  D/L Matlab
+4.  D/L mym (Matlab interface kit for MySQL)
+4.  Setup Matlab compiler - change the
+/Applications/MATLAB_R2011b.app/bin/mexopts.sh
+references to g++-4.2 and gcc-4.2 to just be g++ and gcc
+5.  mex compile the mym library as such
+%this worked at first, and then later on did not work
+%mex -I/Volumes/Server HD/usr/local/mysql/include -L/Volumes/Server HD/usr/local/mysql/lib -lz -lmysqlclient mym.cpp
+
+%this worked last time I tried... go figure
+mex -I/usr/local/mysql/include -L/usr/local/mysql/lib -lz -lmysqlclient mym.cpp
+6.  copy libmysqlclient.18.dylib from the mysql/lib directory to a directory in Matlab's search path
 
 # Advanced
 
