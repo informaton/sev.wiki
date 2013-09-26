@@ -16,13 +16,13 @@ To Install MySQL on MacOSX with MATLAB interface
 references to g++-4.2 and gcc-4.2 to just be g++ and gcc
 5.  mex compile the mym library as such
 
-This worked at first, and then later on did not work
+- This worked at first, and then later on did not work
 
- - mex -I/Volumes/Server HD/usr/local/mysql/include -L/Volumes/Server HD/usr/local/mysql/lib -lz -lmysqlclient mym.cpp
+  - mex -I/Volumes/Server HD/usr/local/mysql/include -L/Volumes/Server HD/usr/local/mysql/lib -lz -lmysqlclient mym.cpp
 
-This worked last time I tried... go figure
- - mex -I/usr/local/mysql/include -L/usr/local/mysql/lib -lz -lmysqlclient mym.cpp
-6.  copy libmysqlclient.18.dylib from the mysql/lib directory to a directory in Matlab's search path
+- This worked last time I tried... go figure
+  - mex -I/usr/local/mysql/include -L/usr/local/mysql/lib -lz -lmysqlclient mym.cpp
+6.  copy libmysqlclient.18.dylib from the mysql/lib directory to a directory in MATLAB's search path
 
 
 ## Windows 
