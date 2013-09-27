@@ -1,0 +1,5 @@
+SEV has two modes of operation:
+
+ - Single Study Viewing
+
+ - Batch Mode
