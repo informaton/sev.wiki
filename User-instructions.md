@@ -2,4 +2,4 @@ SEV has two modes of operation:
 
  - Single Study Viewing
 
- - [[Batch Mode]]
+ - [Batch Mode](batch_mode_instructions)
