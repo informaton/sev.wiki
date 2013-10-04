@@ -28,21 +28,7 @@ Pop out: Creates MATLAB figure of display
 
 Event toolbox: Opens Event Toolbox
 
-## Using plm calculator
-
-Settings
-
-Filter with anc – toggle 0/1. 
-
-Min_duration_sec – default 0.5
-
-Average power window – default 20
-
-Merge within sec – default 2. This is when there are two LMs within a window and the program counts them as one
-
-Use summer – toggle 0/1. small LMs will be amplified
-
-Median removal – toggle 0/1. Looks at “density” of LMs
+[Classification Toolbox]
 
 ### Filter toolbox
 Use anc_rls1 filter with ECG as reference channel
