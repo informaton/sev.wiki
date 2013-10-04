@@ -28,7 +28,7 @@ Pop out: Creates MATLAB figure of display
 
 Event toolbox: Opens Event Toolbox
 
-[Classification Toolbox]
+[[Classification Toolbox]]
 
 ### Filter toolbox
 Use anc_rls1 filter with ECG as reference channel
