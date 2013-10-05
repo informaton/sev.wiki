@@ -6,14 +6,14 @@ The PLM calculator uses a variable noisefloor and triple amplitude threshold to 
  - ECG - Second channel is optional, but required if filter_with_anc is 1..
 #Settings
 
- - Filter with anc – {0, 1} : 0 means not to filter with adaptive noise cancellation;  1 means to adaptively remove the reference channel. 
- -Min_duration_sec – default 0.5
+ - Filter with anc – {0, 1} : 0 means not to filter with Adaptive Noise Cancellation;  1 means to adaptively remove the reference channel. 
+ -Min_duration_sec – {default 0.5} : 
 
-Average power window – default 20
+Average power window – {default 20} :
 
-Merge within sec – default 2. This is when there are two LMs within a window and the program counts them as one
+Merge within sec – {default 2} : This denotes the window size around when two LMs are merged and counted as one
 
-Use summer – toggle 0/1. small LMs will be amplified
+Use summer – {0, 1} : Toggles off and on a 2 sample summer that increases signal to noise ratio
 
-Median removal – toggle 0/1. Looks at “density” of LMs
+Median removal – {0, 1} : Looks at “density” of LMs
 
