@@ -67,26 +67,7 @@ Show MUSIC
 
 Epoch statistics – shows table of median, mean, avg power, rms, variance, standard deviation, entropy
 
-### Right-clicking on “plm_calculator” label on the left hand side
-Next event epoch
 
-Previous event epoch – takes you directly to the next/previous event
-
-Delete event – deletes channel
-
-Rename event – renames channel
-
-Show histogram – histogram on bottom left shows counts of events divided among sleep stages
-
-Summary statistics – shows count statistics in tabular form: count, count/hr, duration (sec), duration index (sec/hour), pct count; all, stages 1-5
-
-Export to workspace
-
-Change color
-
-Parameter – changes parameter that labels events: median, rms, abs amplitude, dur sec, density, auc, low uV, high uV, HR min, HR max, HR lead, HR lag, HR delta, HR run, HR slope, none
-
-Update – pops up properties for PLM calculator
 
 
 
