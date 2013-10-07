@@ -4,19 +4,31 @@ There are several parameters that can be adjusted using the SEV interface which 
 
 The initialization file is overwritten (or created) each time SEV is closed. In order to keep track of which SEV parameters were used on a particular batch job, an initialization file with the batch parameters is stored in the same directory as the other batch analysis files.
 
-Toolbar Buttons:
+# Toolbar Buttons:
+Illustrated left to right
 
-Load EDF
+##Load EDF
 
-Event Toolbox
+Brings up Load EDF dialog box
 
-Filter Toolbox
+##Event Toolbox
 
-Compare Events
+Brings up Event Toolbox
 
-General Editing (on/off)
+##Filter Toolbox
 
-Marking (on/off)
+Brings up Filter Toolbox
+
+##Compare Events
+Brings up Event Comparison dialog box
+
+##General Editing (on/off)
+Highlights a section of a channel. If you right click on the highlighted section, it brings up options to: Plot the area in a different window, Copy to Clipboard, Show PSD, and Show MUSIC.
+
+
+##Marking (on/off)
+
+Click and drag to highlight a section of a channel for an event marker. Next to the button there is a menu to indicate the type of event (Muscle Activity, Leg Movement, Artifact, etc.) Right-clicking on the event marker brings up a menu to Change the Color, Adjust Offset, and Show Histogram (under bottom left hand corner, under EvtStats)
 SEV has two modes of operation:
 
 #  - Single Study Viewing
