@@ -4,6 +4,8 @@ The PLM calculator uses a variable noisefloor and triple amplitude threshold to 
 
  - LAT/RAT - The first channel is a leg EMG
  - ECG - Second channel is optional, but required if filter_with_anc is 1..
+
+
 #Settings
 
  - Filter with anc – {0, 1} : 0 means not to filter with Adaptive Noise Cancellation;  1 means to adaptively remove the reference channel. 
