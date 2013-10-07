@@ -1,3 +1,9 @@
+# Initialization
+
+There are several parameters that can be adjusted using the SEV interface which help with analysis.  In order to prevent having to continually set these parameters for each instance that SEV is run or trying to remember what the parameters were for a particular occasion an initialization feature was created.  At startup, SEV checks for its initialization file.  If the file does not exist then preset values are loaded.  When SEV is closed, the last set parameters be it the defaults that were loaded or values that were changed by the user, are saved to an initialization file in the same directory as the SEV program.  The values and parameters in this file are loaded into SEV on subsequent execution.  
+
+The initialization file is overwritten (or created) each time SEV is closed. In order to keep track of which SEV parameters were used on a particular batch job, an initialization file with the batch parameters is stored in the same directory as the other batch analysis files.
+
 SEV has two modes of operation:
 
 #  - Single Study Viewing
