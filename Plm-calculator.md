@@ -39,7 +39,7 @@ Export to workspace
 
 Change color
 
-Parameter – changes parameter that labels events: median, rms, abs amplitude, dur sec, density, auc, low uV, high uV, HR min, HR max, HR lead, HR lag, HR delta, HR run, HR slope, none
+Parameter – changes parameter that labels events: median (default), rms, abs amplitude, dur sec, density, auc, low uV, high uV, HR min, HR max, HR lead, HR lag, HR delta, HR run, HR slope, none
 
 Update – pops up properties for PLM calculator
 
