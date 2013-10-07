@@ -4,6 +4,19 @@ There are several parameters that can be adjusted using the SEV interface which 
 
 The initialization file is overwritten (or created) each time SEV is closed. In order to keep track of which SEV parameters were used on a particular batch job, an initialization file with the batch parameters is stored in the same directory as the other batch analysis files.
 
+Toolbar Buttons:
+
+Load EDF
+
+Event Toolbox
+
+Filter Toolbox
+
+Compare Events
+
+General Editing (on/off)
+
+Marking (on/off)
 SEV has two modes of operation:
 
 #  - Single Study Viewing
