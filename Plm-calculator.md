@@ -3,7 +3,10 @@ The PLM calculator uses a variable noisefloor and triple amplitude threshold to 
 #Channels Used
 
  - LAT/RAT - The first channel is a leg EMG
- - ECG - Second channel is optional, but required if filter_with_anc is 1..
+ - ECG - Second channel is optional, but required if filter_with_anc is 1.
+
+#Normal operation
+In the Event Toolbox under the PLM Calculator menu, there is the option of synthesizing a new channel for the PLM calculator output, or assigning the events to an existing channel.
 
 
 #Settings
@@ -18,4 +21,6 @@ Merge within sec – {default 2} : This denotes the window size around when two 
 Use summer – {0, 1} : Toggles off and on a 2 sample summer that increases signal to noise ratio
 
 Median removal – {0, 1} : Looks at “density” of LMs
+
+PLM_calculator events channel
 
