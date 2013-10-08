@@ -39,7 +39,7 @@ To start the SEV, make sure MATLAB is in the directory where sev.m is located. T
 
 ## Loading an EDF
 
-Load the EDF of your choice by going to File>Load EDF in the drop down menu. Alternatively, type "Ctrl-L".
+Load the EDF of your choice by going to File>Load EDF in the drop down menu. Alternatively, type "Ctrl-L" or click on the toolbar button. 
 This brings up a list of channels. Check the box(es) of channels you wish to display.
 
 ![loadedf](http://www.stanford.edu/~jli17/edf_loaded_1.PNG)
@@ -66,7 +66,7 @@ Event toolbox: Opens Event Toolbox
 [[Classification Toolbox]]
 
 ### Filter toolbox
-Use anc_rls1 filter with ECG as reference channel
+The filter toolbox gives you a choice of several commonly used filters to be applied to one or more channels. Each individual filter has its own options. 
 
 ### Right clicking on channel graph directly:
 
