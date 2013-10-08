@@ -19,7 +19,7 @@ Removing the mean helps prevent leakage into adjacent frequencies [O&S pg 838]. 
 
 When saving the PSD to file, each windowed segment is flagged as either overlapping or nonoverlapping with artifactual data.  If any section of the PSD window has artifact within it then it is marked as an artifactual periodogram.  The current sleep stage of each periodogram is also saved to the file.  This is useful for further analysis of the effects of artifacts on the PSD and the behavior of the PSD in different sleep stages.  
 
-
+![hann window](http://www.stanford.edu/~jli17/hannwindowpsd.png)
 
 An option is also provided to save the FFT values to file in case different methods of calculating the PSD in the future are desired.  Only the magnitude of the FFT is saved to file.  A dialog interface was created (Figure 3) to allow the user to select the various parameters used in calculating the FFT and PSD.  Different window types can be selected along with the window length in seconds as well as the interval.  Combining the window length with the interval can produce different degrees of overlap. For example, changing the interval in Figure 3 to one-second would result in a 50% overlap (currently there is no overlap). 
 
