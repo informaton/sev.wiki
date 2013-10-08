@@ -7,6 +7,8 @@ The initialization file is overwritten (or created) each time SEV is closed. In 
 # Toolbar Buttons:
 Illustrated left to right
 
+![toolbar](http://www.stanford.edu/~jli17/toolbar.PNG)
+
 ##Load EDF
 
 Brings up Load EDF dialog box
