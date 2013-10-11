@@ -11,3 +11,5 @@ Event Detection and Artifact Detection allows selection of event/artifact detect
 Power Spectrum allows selection of PSD or MUSIC power spectrum.
 
 Sample Batch Mode Output 
+
+The batch mode will create a log file that outputs to the root pathname you supplied in the Output Settings above. It will be named '_log.txt' plus the date and time created. Information on number files the batch process was run on, event detectors run, artifact detectors run, and power spectral density run plus parameters for all. It then reports on successfully processed EDFs or errors encountered, and time needed to complete processes.
