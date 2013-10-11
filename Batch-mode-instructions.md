@@ -9,3 +9,5 @@ The Create Channels section loads channels. You can add as many channels as you 
 Event Detection and Artifact Detection allows selection of event/artifact detectors, similar to the event toolbox. 
 
 Power Spectrum allows selection of PSD or MUSIC power spectrum.
+
+Sample Batch Mode Output 
