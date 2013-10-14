@@ -33,8 +33,20 @@ Show MUSIC
 
 Epoch statistics – shows table of median, mean, avg power, rms, variance, standard deviation, entropy
 
-Take screenshot:
+### Take screenshot:
+
 Saves current main window display. Can choose target directory and choice of PNG or JPG. 
+
+### Import
+
+Imports Events from .SCO, .txt, container file (.evt), or database.
+
+### Export
+Exports Events to .txt, container file (.evt), PSD or FFT to .txt.
+
+### Load channels
+
+Loads additional channels after loading EDF
 
 
 
