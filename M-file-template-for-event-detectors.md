@@ -23,22 +23,21 @@ Developers can choose to allow users (to include themselves) to adjust certain p
 
 The following code is taken from <i>detection_artifact_hp_20hz.m</i> and is shown here as an example of how to define which parameters will be available to users through SEV's graphical interface, and how their default values are set. 
 
-**if(~isempty(optional_params))
-    params = optional_params;
-else
-   pfile = strcat(mfilename('fullpath'),'.plist');    
-    if(exist(pfile,'file'))
-        params = plist.loadXMLPlist(pfile);
+    if(~isempty(optional_params))
+     params = optional_params;
     else
-        params.scale_factor=1.5;
-        params.rms_short_sec=2;
-        params.rms_long_min=5;
-        params.additional_bufer_sec = 1; 
-        params.merge_within_sec = 5;        
-        plist.saveXMLPlist(pfile,params);
-    end
-end
-**
+        pfile = strcat(mfilename('fullpath'),'.plist');    
+        if(exist(pfile,'file'))
+            params = plist.loadXMLPlist(pfile);
+         else
+             params.scale_factor=1.5;
+             params.rms_short_sec=2;
+             params.rms_long_min=5;
+             params.additional_bufer_sec = 1; 
+             params.merge_within_sec = 5;        
+             plist.saveXMLPlist(p**file,params);
+         end
+     end
 
 If optional parameters are passed in, then the code stores them in the <i>params</i> variable.
 
