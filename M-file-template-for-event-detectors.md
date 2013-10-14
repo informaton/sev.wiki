@@ -8,8 +8,8 @@ The SEV prototype for any MATLAB based pattern recognition classifier (i.e. an e
 
 where <i>funcname</i> should be replaced with the actual filename (sans .m) or equivalently the detector name.  
 
- ##signal_data
-__signal_data  is either a vector of one polysomnography recording, or a cell containing two or more vectors of polysomnogram recordings.  Many event detection algorithms require only one channel for processing, while others (like the PLM calculator) require additional channels for reference cleaning or context.
+## signal_data
+<b>signal_data</b>  is either a vector of one polysomnography recording, or a cell containing two or more vectors of polysomnogram recordings.  Many event detection algorithms require only one channel for processing, while others (like the PLM calculator) require additional channels for reference cleaning or context.
 
 The PLM calculator's prototype is
 `function detectStruct = detection_plm_calculator(channel_cell_data, optional_params, stageStruct)`
