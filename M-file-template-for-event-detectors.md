@@ -65,7 +65,7 @@ If no file is found, then default parameter fields are added with corresponding 
         
         plist.saveXMLPlist(pfile,params);
     end
-end
+  end
 
 ### Troubleshooting
 If you have added or removed a params field and a .plist file already exists, you will need to delete the .plist file and run the detection .m file again.  For example, if I decide that I no longer want to give the user the option to change <i>additional_buffer_sec</i>, and remove it from the above snippet in  <i>detection_artifact_hp_20hz.m</i>, then I should next delete <i>detection_artifact_hp_20hz.plist</i> from the <i>+detection</i> directory before running the event detector in the SEV.
