@@ -2,5 +2,5 @@ A major advantage of SEV is the <i>hooks</i> it provides that developers can use
 
 Adding new methods to the event detection or filtering toolboxes can be done by following the appropriate template for each.  
 
-##[[M-file template for event detectors]]
-##[[M-file template for filters]]
+#### [[M-file template for event detectors]]
+#### [[M-file template for filters]]
