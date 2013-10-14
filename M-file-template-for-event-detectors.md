@@ -23,10 +23,10 @@ Developers can choose to allow users (to include themselves) to adjust certain p
 
 The following code is taken from <i>detection_artifact_hp_20hz.m</i> and is shown here as an example of how to define which parameters will be available to users through SEV's graphical interface, and how their default values are set. 
 
-`if(~isempty(optional_params))
+`**if(~isempty(optional_params))
     params = optional_params;
-else`
-`    pfile = strcat(mfilename('fullpath'),'.plist');    
+else
+   pfile = strcat(mfilename('fullpath'),'.plist');    
     if(exist(pfile,'file'))
         params = plist.loadXMLPlist(pfile);
     else
@@ -37,17 +37,19 @@ else`
         params.merge_within_sec = 5;        
         plist.saveXMLPlist(pfile,params);
     end
-end`
+end
+**`
 
 If optional parameters are passed in, then the code stores them in the <i>params</i> variable.
+
 `if(~isempty(optional_params)
-    params = optional_params;`
+    params = optional_params;
+`
 
 Otherwise, SEV checks to see if a .plist file exists which will holds the last used parameter settings, and loads them if the file exists.  The file is the same name as detection .m file, but with the .m extension replaced by .plist (this is done automatically with the strcat and mfilename('fullpath') calls:
 
 `else
-    pfile = strcat(mfilename('fullpath'),'.plist');
-    
+    pfile = strcat(mfilename('fullpath'),'.plist');    
     if(exist(pfile,'file'))
         params = plist.loadXMLPlist(pfile);
 `
