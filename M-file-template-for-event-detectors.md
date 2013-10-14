@@ -14,8 +14,11 @@ __signal_data  is either a vector of one polysomnography recording, or a cell co
 The PLM calculator's prototype is
 'function detectStruct = detection_plm_calculator(channel_cell_data, optional_params, stageStruct)'
 
-The leg EMG data is found in __channel_cell_data{1} and the reference ECG data is in __channel_cell_data{2}'.
+The leg EMG data is found in <i>channel_cell_data{1}</i> and the reference ECG data is in <i>channel_cell_data{2}</i>.
 
 ##optional_params
+Developers can choose to allow users (to include themselves) to adjust certain parameters of their algorithm if they wish.  This can be helpful during development process where some fine tuning is needed on the fly or where a variety of parameter choices may be acceptable under possible settings (e.g. wavelet based methods with different kernel choices).  
+<i>optional_params</i> is an optional argument, which is either empty, or is a struct whose fields may be adjusted by the user and accessed within the event detection .m file.  
+
 
 ##stageStruct
