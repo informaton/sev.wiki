@@ -33,6 +33,9 @@ Show MUSIC
 
 Epoch statistics – shows table of median, mean, avg power, rms, variance, standard deviation, entropy
 
+Take screenshot:
+Saves current main window display. Can choose target directory and choice of PNG or JPG. 
+
 
 
 
