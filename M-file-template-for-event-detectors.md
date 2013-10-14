@@ -9,14 +9,15 @@ The SEV prototype for any MATLAB based pattern recognition classifier (i.e. an e
 where <i>funcname</i> should be replaced with the actual filename (sans .m) or equivalently the detector name.  
 
 ## signal_data
-<b>signal_data</b>  is either a vector of one polysomnography recording, or a cell containing two or more vectors of polysomnogram recordings.  Many event detection algorithms require only one channel for processing, while others (like the PLM calculator) require additional channels for reference cleaning or context.
+<b><i>signal_data</i></b>  is either a vector of one polysomnography recording, or a cell containing two or more vectors of polysomnogram recordings.  Many event detection algorithms require only one channel for processing, while others (like the PLM calculator) require additional channels for reference cleaning or context.
 
 The PLM calculator's prototype is
+
 `function detectStruct = detection_plm_calculator(channel_cell_data, optional_params, stageStruct)`
 
 The leg EMG data is found in <i>channel_cell_data{1}</i> and the reference ECG data is in <i>channel_cell_data{2}</i>.
 
-##optional_params
+## optional_params
 Developers can choose to allow users (to include themselves) to adjust certain parameters of their algorithm if they wish.  This can be helpful during development process where some fine tuning is needed on the fly or where a variety of parameter choices may be acceptable under possible settings (e.g. wavelet based methods with different kernel choices).  
 <i>optional_params</i> is an optional argument, which is either empty, or is a struct whose fields may be adjusted by the user and accessed within the event detection .m file.  Event detection specific parameters are saved in a .plist (xml-based) file in order to retain user preferences.
 
@@ -25,8 +26,7 @@ The following code is taken from <i>detection_artifact_hp_20hz.m</i> and is show
 `if(~isempty(optional_params)
     params = optional_params;
 else
-    pfile = strcat(mfilename('fullpath'),'.plist');
-    
+    pfile = strcat(mfilename('fullpath'),'.plist');    
     if(exist(pfile,'file'))
         params = plist.loadXMLPlist(pfile);
     else
@@ -34,11 +34,11 @@ else
         params.rms_short_sec=2;
         params.rms_long_min=5;
         params.additional_bufer_sec = 1; 
-        params.merge_within_sec = 5;
-        
+        params.merge_within_sec = 5;        
         plist.saveXMLPlist(pfile,params);
     end
-end`
+end
+`
 
 If optional parameters are passed in, then the code stores them in the <i>params</i> variable.
 `if(~isempty(optional_params)
