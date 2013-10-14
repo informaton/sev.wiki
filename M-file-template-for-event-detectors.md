@@ -87,3 +87,14 @@ SEV passes sleep staging and basic sleep scoring information to the detection al
  - filename : the filename of the .STA file that the staging data was parsed from.
  - standard_epoch_sec : the epoch size in seconds that stages were scored on (30 seconds is typical)
  - study_duration_in_seconds: duration of the sleep study in seconds (29850 - 30000 are typical for over night studies)
+
+# Incorporating event detectors into SEV
+Newly created event classifiers are added to the SEV by inserting a description line into the **detection.inf** file found in the _+detection_ path.  This file can be edited with MATLAB (e.g. type `edit +detection/detection.inf` from MATLAB's console window when in SEV's working directory) or any text editor.  
+
+The first line should not be changed and contains the header, or descriptive fields that must be entered for each event detection algorithm that will be used by SEV.  
+
+`#MATLAB_filename   Label Number_of_channels_required Dialog_name Batch_mode_score`
+
+Each following row describes how an event detector is viewed and handled by SEV.
+
+Once the fields have been entered, save the file and then run SEV's event detection toolbox and select your new algorithm to see your updates.  
