@@ -7,7 +7,7 @@ The filter toolbox gives you a choice of several commonly used filters to be app
 
 ### Right clicking on channel graph directly:
 
-Resize – use mouse wheel to size graph vertically
+Resize – use mouse wheel or PgUp/PgDn to size graph vertically
 
 Use default size – snaps selected graph back to default size
 
