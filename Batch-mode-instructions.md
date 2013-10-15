@@ -4,13 +4,16 @@ Select 'Batch>Enter batch mode' or Ctrl+B.
 
 This brings up the SEV batch mode dialog box. The first section allows you to select the EDF directory to load the EDF batch. The "EDF Directory" button allows you to select the pathname. "Output Settings" brings up another dialog box for the naming convention, classifier format, summaries, and target output directory for output of the batch process.
 
+![batch](http://www.stanford.edu/~jli17/sevpics/batch_mode_box.PNG)
+
 The Create Channels section loads channels. You can add as many channels as you desire by pressing the "Add Channel" button. "Config" (Rules for Synthesis) brings up the Filter Toolbox, described in the Single User Mode instructions. **IMPORTANT**: if you wish to export created images, check the "export" box next to the channel.
 
 Event Detection and Artifact Detection allows selection of event/artifact detectors, similar to the event toolbox. Settings brings up the screen pictured below. The START column indicates the starting setting for the row parameter, the STOP is the endpoint, and NUM is the number of steps. For example, START of 1, STOP of 5, NUM of 3 would generate three output files per EDF with settings 1, 3, and 5. Here lies the power of the batch mode.
 
 Power Spectrum allows selection of PSD or MUSIC power spectrum.
 
-![batch](http://www.stanford.edu/~jli17/sevpics/batch_mode_box.PNG)
+
+![batch settings](http://www.stanford.edu/~jli17/sevpics/batch_event_settings.PNG)
 
 ## Batch Mode Output 
 
