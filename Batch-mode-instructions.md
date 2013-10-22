@@ -22,3 +22,4 @@ The batch mode will create a log file that outputs to the root pathname you supp
 **BE ADVISED** that the SEV batch processor will automatically overwrite output files of the same type. For example, if you run the electrode pop artifact detector on a set of files on March 12, and run it again on on the same set of files on March 13, you will lose your March 12 data set. 
 
 Two ways to work around this: always designate a new root output directory in Output Settings. Or use the database feature.
+
