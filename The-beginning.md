@@ -98,6 +98,7 @@ Pop out: Creates MATLAB figure of display
 
 Event toolbox: Opens Event Toolbox
 
+## File Menu
 Take a screenshot:
 
 Records current contents of the main display window. 
