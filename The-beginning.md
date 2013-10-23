@@ -97,6 +97,13 @@ Pop out: Creates MATLAB figure of display
  (MATLAB figure toolbox is available in this window.)
 
 Event toolbox: Opens Event Toolbox
+
+Take a screenshot:
+
+Records current contents of the main display window. 
+
+Default settings: outputs to /artifacts/images folder. Saves as PNG.
+
 ## Help
 www.stanford.edu/~hyatt4/software/sev
 
