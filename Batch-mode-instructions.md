@@ -23,3 +23,5 @@ The batch mode will create a log file that outputs to the root pathname you supp
 
 Two ways to work around this: always designate a new root output directory in Output Settings. Or use the database feature.
 
+A tab separated text file is generated for every EDF processed. Variables measured depend on the artifact/event detector used, but typically, start time of events, duration of events, epoch, and sleep stage are recorded.
+
