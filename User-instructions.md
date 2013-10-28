@@ -33,6 +33,16 @@ Show MUSIC
 
 Epoch statistics – shows table of median, mean, avg power, rms, variance, standard deviation, entropy
 
+### Changing scale of channel
+
+Occasionally with some of the respiratory measurements (Chest, Abd, RIP-Sum), the units are in microvolts when the signal is clearly in the 0.1-10 V range. This results in a huge signal that stretches beyond the limits of the display window and even resizing will be inadequate. We will work on that.
+
+In the meantime, here are a couple of solutions to this problem:
+
+1) Right-click on channel graph and "copy epoch to clipboard." In MATLAB command window, paste the epoch and set it to a variable like "x". Then you can plot x.
+
+2) This is the better solution. Go to the Filter Toolbox and select "filter_scale." Set scaling factor to .001. Then resize or use default scale.
+
 ### Take screenshot:
 
 Saves current main window display. Can choose target directory and choice of PNG or JPG. 
