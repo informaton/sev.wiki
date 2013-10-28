@@ -51,6 +51,8 @@ Saves current main window display. Can choose target directory and choice of PNG
 
 Imports Events from .SCO, .txt, container file (.evt), or database.
 
+The Import event from .SCO option automatically selects the .SCO file corresponding to the loaded .EDF file, if you kept the default naming convention.
+
 ### Export
 Exports Events to .txt, container file (.evt), PSD or FFT to .txt.
 
