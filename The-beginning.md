@@ -66,6 +66,9 @@ Highlights a section of a channel. If you right click on the highlighted section
 ##Marking (on/off)
 
 Click and drag to highlight a section of a channel for an event marker. Next to the button there is a menu to indicate the type of event (Muscle Activity, Leg Movement, Artifact, etc.) Right-clicking on the event marker brings up a menu to Change the Color, Adjust Offset, and Show Histogram (under bottom left hand corner, under EvtStats)
+
+Such manual marking can be exported like an scored event file.
+
 SEV has two modes of operation:
 
 #  - Single Study Viewing
