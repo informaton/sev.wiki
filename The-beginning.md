@@ -35,14 +35,14 @@ There are several parameters that can be adjusted using the SEV interface which 
 
 The initialization file is overwritten (or created) each time SEV is closed. In order to keep track of which SEV parameters were used on a particular batch job, an initialization file with the batch parameters is stored in the same directory as the other batch analysis files.
 
-![begin screen](http://www.stanford.edu/~jli17/begin_screen.PNG)
+![begin screen](http://www.stanford.edu/~jli17/sevpics/begin_screen.PNG)
 
 
 
 # Toolbar Buttons:
 Illustrated left to right
 
-![toolbar](http://www.stanford.edu/~jli17/toolbar.PNG)
+![toolbar](http://www.stanford.edu/~jli17/sevpics/toolbar.PNG)
 
 ##Load EDF
 
