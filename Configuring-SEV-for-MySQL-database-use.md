@@ -1,4 +1,4 @@
-Advanced SEV features utilize a MySQL database which is freely available.  Instructions for downloading and installing Apache's MySQL server are provided below for [Mac OS X](#macosx) and [Windows](windows) operating system. 
+Advanced SEV features utilize a MySQL database which is freely available.  Instructions for downloading and installing Apache's MySQL server are provided below for [Mac OS X](#macosx) and [Windows](#windows) operating system. 
 
 The **_mym_** MATLAB/MySQL driver must be installed as well.  
 
@@ -32,7 +32,7 @@ references to g++-4.2 and gcc-4.2 to just be g++ and gcc
 6.  Copy libmysqlclient.18.dylib from the mysql/lib directory to a directory in MATLAB's search path
 
 
-## Windows 
+## <a name="windows"></a>Windows 
 
 Windows users should use http://dev.mysql.com/downloads/windows/
 
