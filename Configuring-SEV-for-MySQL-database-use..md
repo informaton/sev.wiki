@@ -1,6 +1,6 @@
-Advanced SEV features utilize a MySQL database.  Apache's MySQL may be downloaded for free from the mysql website using the following instructions for Mac or Windows.  
+Advanced SEV features utilize a MySQL database which is freely available.  Instructions for downloading and installing Apache's MySQL server are provided below for [Mac OS X] and Windows operating system. 
 
-The <i>mym</i> MATLAB/MySQL driver must be installed as well.  
+The **_mym_** MATLAB/MySQL driver must be installed as well.  
 
 # Installing mYm.
 
@@ -11,7 +11,7 @@ Click on the link to download mYm and the Windows .msi setup file. This will be 
 
 # Installing MySQL
 
-## Mac OS X
+## [Mac OS X][Mac-OS-X-ref]
 To Install MySQL on MacOSX with MATLAB interface
 
 1.  D/L MySQL
