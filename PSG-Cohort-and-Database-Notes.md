@@ -13,18 +13,16 @@ ________________________________________
 
 The study information table contains metadata on each study conducted.  It is primarily used to provide a single identification (i.e. PRIMARY KEY) for each study conducted based on patient’s ID and their visit number.  Should be populated before diagnostics_t, and requires a directory of names containing the edf’s to populate the table from.
 
-<ol>Source
-<li>auxiliary/create_StudyInfo_T.m</li>
-</ol>
-<ol>Input
-<li>Pathname of .EDF files</li>
-<li>DBname, DBuser, DBpassword</li>
-</ol>
-<ol>Output
-<li>Study Information (below) fields go into StudyInfo_T table of DBname 
-        database</li>
-</ol>
-Fields
+## Source
+<li>auxiliary/create_StudyInfo_T.m
+## Input
+Pathname of .EDF files
+DBname, DBuser, DBpassword
+
+## Output
+Study Information (below) fields go into StudyInfo_T table of DBname 
+        database
+## Fields
 >(PatID, VARCHAR(5)) – ACA<br>
         _A unique identifier for each patient_<br>
 (StudyNum, TINYINT(3) Unsigned) – 1,2,…M; <br>
@@ -58,24 +56,17 @@ The staging table holds statistical information derived from .STA files
 	(1b) Cell of stage stat structures that follows below field name convention
 	(2) Stat fields go into TableName table of DBname database
 
-## Fields
-(PatStudyKey, SMALLINT UNSIGNED NOT NULL) – 1,2,3,…M
-A unique identifier for each patient study
- (Stage, ENUM) – ‘NREM’,0,1,2,3,4,5,6,7;
- The stage of sleep being examined
-(Duration, INTEGER) – 0,30,60,…30*N; 
-duration of sleepID/stage in seconds
-(Count, INTEGER) – 0,1,2,…; 
-number of 30-s epochs of the sleep stage
-(Pct_study, REAL) – 0,…1;
-percent of entire study the sleep stage represents
-(Pct_sleep, REAL) – 0,…1; 
-percent of sleep the stage represents
-(Num_cycles, INTEGER) – 0,1,2,…; 
-number of cycles exhibited by the sleep stage
-(Latency, INTEGER) – 0,30,60,…30*N; 
-delay in seconds from sleep onset to stage
-PRIMARY KEY (PatStudyKey, SleepID)
+| Field | Type | Description |
+| --- | --- | --- |
+| PatStudyKey | SMALLINT UNSIGNED NOT NULL  – 1,2,3,…M | A unique identifier for each patient study |
+ | Stage | ENUM  – ‘NREM’,0,1,2,3,4,5,6,7; | The stage of sleep being examined |
+| Duration | INTEGER – 0,30,60,…30*N; |  duration of sleepID/stage in seconds |
+| Count | INTEGER  – 0,1,2,…; | number of 30-s epochs of the sleep stage |
+| Pct_study | REAL – 0,…1; | percent of entire study the sleep stage represents |
+| Pct_sleep | REAL – 0,…1; | percent of sleep the stage represents |
+| Num_cycles | INTEGER – 0,1,2,…; | number of cycles exhibited by the sleep stage |
+|Latency | INTEGER – 0,30,60,…30*N; | delay in seconds from sleep onset to stage |
+| PRIMARY KEY  | PatStudyKey | SleepID |
 
 ________________________________________
 
