@@ -15,14 +15,14 @@ Instructions for downloading **_[mym](#mym)_** are directly below.
 
 Alternatively, Windows users can follow instructions on http://bote.wikidot.com/mysql-install and download [Windows mym .msi setup file](http://kspace.cdvp.dcu.ie/public/mym.zip). This will be mym version 1.0.8, not the latest version.
 
-1. Setup MATLAB compiler to compile mym.
+2. Setup MATLAB compiler to compile mym.
 
 MATLAB's mex compiler requires a C/C++ compiler on the operating system.  These C/C++ compilers are freely available for Linux, Mac OS X, and Windows operating systems.
 
 Note: Macintosh users may need to make the following changes if mex does not work correctly within MATLAB: change the /Applications/MATLAB_R2011b.app/bin/mexopts.sh 
 references to g++-4.2 and gcc-4.2 to just be g++ and gcc
 
-1. mex compile the mym library
+3. mex compile the mym library
 
   _Option 1_
   - mex -I/Volumes/Server HD/usr/local/mysql/include -L/Volumes/Server HD/usr/local/mysql/lib -lz -lmysqlclient mym.cpp
@@ -30,7 +30,7 @@ references to g++-4.2 and gcc-4.2 to just be g++ and gcc
   _Option 2_ (If Option 1 fails)
   - mex -I/usr/local/mysql/include -L/usr/local/mysql/lib -lz -lmysqlclient mym.cpp
 
-1. Copy **libmysqlclient.18.dylib** from the _mysql/lib_ directory to a directory in MATLAB's search path
+4. Copy **libmysqlclient.18.dylib** from the _mysql/lib_ directory to a directory in MATLAB's search path
 
 
 
