@@ -13,12 +13,18 @@ ________________________________________
 
 The study information table contains metadata on each study conducted.  It is primarily used to provide a single identification (i.e. PRIMARY KEY) for each study conducted based on patient’s ID and their visit number.  Should be populated before diagnostics_t, and requires a directory of names containing the edf’s to populate the table from.
 
-;Source: (1) auxiliary/create_StudyInfo_T.m
-;Input: (1) Pathname of .EDF files
-(2) DBname, DBuser, DBpassword
-;Output:(1) Study Information (below) fields go into StudyInfo_T table of DBname 
-        database
-;Fields:
+<ol>Source
+<li>auxiliary/create_StudyInfo_T.m</li>
+</ol>
+<ol>Input
+<li>Pathname of .EDF files</li>
+<li>DBname, DBuser, DBpassword</li>
+</ol>
+<ol>Output
+<li>Study Information (below) fields go into StudyInfo_T table of DBname 
+        database</li>
+</ol>
+Fields
 (PatID, VARCHAR(5)) – ACA
         _A unique identifier for each patient_
 (StudyNum, TINYINT(3) Unsigned) – 1,2,…M; 
