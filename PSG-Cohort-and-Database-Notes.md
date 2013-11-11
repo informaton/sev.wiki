@@ -129,3 +129,12 @@ Source:<br>
 | Params |	BLOB |	Parameters associated with the event – a structure |
 
 
+# {Diagnostics _T}
+source file(s): <br>
+1.	Database/create_WSC_Diagnostics_T.m<br>
+2.	Database/wsc_datasheet.txt <br>
+3.	Database/wsc_snps_corrected.txt<br>
+4.	Database/wsc_drug_info.xls<br>
+
+
+The information from the tab-delimited and .xls source files (2,3,4) are loaded into the table using (1).  SNP input .txt file must be generated using `convertSNPFile2WSCFile.m` script and WSC .xls medication list received from Robin.
