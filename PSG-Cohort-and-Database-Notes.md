@@ -56,17 +56,17 @@ The staging table holds statistical information derived from .STA files
 	(1b) Cell of stage stat structures that follows below field name convention
 	(2) Stat fields go into TableName table of DBname database
 
-| Field | Type | Description |
-| --- | --- | --- |
-| PatStudyKey | SMALLINT UNSIGNED NOT NULL  – 1,2,3,…M | A unique identifier for each patient study |
-| Stage | ENUM  – ‘NREM’,0,1,2,3,4,5,6,7; | The stage of sleep being examined |
-| Duration | INTEGER – 0,30,60,…30*N; |  duration of sleepID/stage in seconds |
-| Count | INTEGER  – 0,1,2,…; | number of 30-s epochs of the sleep stage |
-| Pct_study | REAL – 0,…1; | percent of entire study the sleep stage represents |
-| Pct_sleep | REAL – 0,…1; | percent of sleep the stage represents |
-| Num_cycles | INTEGER – 0,1,2,…; | number of cycles exhibited by the sleep stage |
-|Latency | INTEGER – 0,30,60,…30*N; | delay in seconds from sleep onset to stage |
-| PRIMARY KEY  | PatStudyKey | SleepID |
+| Field | Type |	Examples | Description |
+| --- | --- | --- | --- |
+| PatStudyKey | SMALLINT UNSIGNED NOT NULL  | 1,2,3,…M | A unique identifier for each patient study |
+| Stage | ENUM  | ‘NREM’,0,1,2,3,4,5,6,7; | The stage of sleep being examined |
+| Duration | INTEGER | 0,30,60,…30*N; |  duration of sleepID/stage in seconds |
+| Count | INTEGER  | 0,1,2,…; | number of 30-s epochs of the sleep stage |
+| Pct_study | REAL | 0,…1; | percent of entire study the sleep stage represents |
+| Pct_sleep | REAL | 0,…1; | percent of sleep the stage represents |
+| Num_cycles | INTEGER | 0,1,2,…; | number of cycles exhibited by the sleep stage |
+|Latency | INTEGER | 0,30,60,…30*N; | delay in seconds from sleep onset to stage |
+| PRIMARY KEY  | PatStudyKey | 1,2,...,M | SleepID |
 
 ________________________________________
 
