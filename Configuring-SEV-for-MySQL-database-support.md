@@ -7,19 +7,22 @@ Instructions for downloading **_[mym](#mym)_** are directly below.
 
 # <a name="mym"></a>mym Installation
 
+**_mym_** is a MATLAB-MySQL connector.
+
 1.  Download [mym](http://sourceforge.net/projects/mym/) from the source forge site.
 
-Alternatively, instructions can be followed from http://bote.wikidot.com/mysql-install
-Windows users: Click on the link to download mYm and the Windows .msi setup file. This will be mym version 1.0.8, not the latest version.
 
-2.  Setup MATLAB compiler to compile mym.
+
+Alternatively, Windows users can follow instructions on http://bote.wikidot.com/mysql-install and download [Windows mym .msi setup file](http://kspace.cdvp.dcu.ie/public/mym.zip). This will be mym version 1.0.8, not the latest version.
+
+1.  Setup MATLAB compiler to compile mym.
 
 MATLAB's mex compiler requires a C/C++ compiler on the operating system.  These C/C++ compilers are freely available for Linux, Mac OS X, and Windows operating systems.
 
 Note: Macintosh users may need to make the following changes if mex does not work correctly within MATLAB: change the /Applications/MATLAB_R2011b.app/bin/mexopts.sh 
 references to g++-4.2 and gcc-4.2 to just be g++ and gcc
 
-3.  mex compile the mym library
+1.  mex compile the mym library
 
   _Option 1_
   - mex -I/Volumes/Server HD/usr/local/mysql/include -L/Volumes/Server HD/usr/local/mysql/lib -lz -lmysqlclient mym.cpp
@@ -27,16 +30,17 @@ references to g++-4.2 and gcc-4.2 to just be g++ and gcc
   _Option 2_ (If Option 1 fails)
   - mex -I/usr/local/mysql/include -L/usr/local/mysql/lib -lz -lmysqlclient mym.cpp
 
-4.  Copy **libmysqlclient.18.dylib** from the _mysql/lib_ directory to a directory in MATLAB's search path
+1.  Copy **libmysqlclient.18.dylib** from the _mysql/lib_ directory to a directory in MATLAB's search path
 
 
 
 # MySQL Installation
 
-To Install MySQL on MacOSX with MATLAB interface
+To Install MySQL on MacOSX with MATLAB interface 
 
-1.  Download and install MySQL
-2.  Download and install **_[mym](#mym)_**, the MATLAB interface driver for MySQL
+Download and install [MySQL](http://dev.mysql.com/downloads/)
+
+Configuration notes can be found at http://bote.wikidot.com/mysql-install
 
 ## <a name="windows"></a>Windows 
 
@@ -60,3 +64,5 @@ Open the installer file and follow the dialog boxes.
 Pick a root password and a Windows Service Name. Choose Standard System Account.
 
 ## <a name="macosx"></a>Mac OS X
+
+
