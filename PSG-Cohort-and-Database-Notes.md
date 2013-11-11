@@ -98,7 +98,7 @@ Provides baseline detector information as found in detection.inf file.  Essentia
 
 ({Detection.inf Header Fields}, NOT NULL VARCHAR(35)
 ---example detection.inf header line---
-#Matlab_filename   Label Number_of_channels_required Dialog_name Batch_mode_score
+`Matlab_filename   Label Number_of_channels_required Dialog_name Batch_mode_score`
 --
 (Matlab_filename, TEXT) – ‘ocular_kupfer’,’spindle_ferrareli’
 	Name of the detector that was used in generating data
