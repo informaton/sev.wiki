@@ -7,33 +7,35 @@ Instructions for downloading **_[mym](#mym)_** are directly below.
 
 # <a name="mym"></a>mym Installation
 
-Go to http://bote.wikidot.com/mysql-install
+1.  Download [mym](http://bote.wikidot.com/mysql-install)
+Windows users: Click on the link to download mYm and the Windows .msi setup file. This will be mym version 1.0.8, not the latest version.
 
-Click on the link to download mYm and the Windows .msi setup file. This will be mym version 1.0.8, not the latest version.
+2.  Setup MATLAB compiler to compile mym.
+
+MATLAB's mex compiler requires a C/C++ compiler on the operating system.  These C/C++ compilers are freely available for Linux, Mac OS X, and Windows operating systems.
+
+Note: Macintosh users may need to make the following changes if mex does not work correctly within MATLAB: change the /Applications/MATLAB_R2011b.app/bin/mexopts.sh 
+references to g++-4.2 and gcc-4.2 to just be g++ and gcc
+
+3.  mex compile the mym library
+
+  _Option 1_
+  - mex -I/Volumes/Server HD/usr/local/mysql/include -L/Volumes/Server HD/usr/local/mysql/lib -lz -lmysqlclient mym.cpp
+
+  _Option 2_ (If Option 1 fails)
+  - mex -I/usr/local/mysql/include -L/usr/local/mysql/lib -lz -lmysqlclient mym.cpp
+
+4.  Copy **libmysqlclient.18.dylib** from the _mysql/lib_ directory to a directory in MATLAB's search path
+
 
 
 # MySQL Installation
 
-
 ## <a name="macosx"></a>Mac OS X
 To Install MySQL on MacOSX with MATLAB interface
 
-1.  D/L MySQL
-2.  D/L XCode
-3.  D/L Matlab
-4.  D/L mym (Matlab interface kit for MySQL)
-4.  Setup Matlab compiler - change the 
-/Applications/MATLAB_R2011b.app/bin/mexopts.sh 
-references to g++-4.2 and gcc-4.2 to just be g++ and gcc
-5.  mex compile the mym library as such
-
-  _This worked at first, and then later on did not work_
-  - mex -I/Volumes/Server HD/usr/local/mysql/include -L/Volumes/Server HD/usr/local/mysql/lib -lz -lmysqlclient mym.cpp
-
- _This worked last time I tried... go figure_
-  - mex -I/usr/local/mysql/include -L/usr/local/mysql/lib -lz -lmysqlclient mym.cpp
-6.  Copy libmysqlclient.18.dylib from the mysql/lib directory to a directory in MATLAB's search path
-
+1.  Download and install MySQL
+2.  Download and install [mym](http://bote.wikidot.com/mysql-install) (Matlab interface kit for MySQL)
 
 ## <a name="windows"></a>Windows 
 
