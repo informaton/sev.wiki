@@ -1,8 +1,8 @@
 Syntax Legend:<br>
-_**PSG Cohort**_
-**[DATABASE NAME_DB]**
-**{Table Name_T}**
- (Field name, FIELD TYPE) – field values; explanation
+_**PSG Cohort**_<br>
+**[DATABASE NAME_DB]**<br>
+**{Table Name_T}**<br>
+ (Field name, FIELD TYPE) – field values; explanation<br>
 
 ________________________________________
 _General Application_
