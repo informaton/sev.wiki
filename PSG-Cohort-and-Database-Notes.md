@@ -138,3 +138,23 @@ source file(s): <br>
 
 
 The information from the tab-delimited and .xls source files (2,3,4) are loaded into the table using (1).  SNP input .txt file must be generated using `convertSNPFile2WSCFile.m` script and WSC .xls medication list received from Robin.
+
+
+# {BloodIron_T}
+source file(s): <br>
+ 1.	Database/create_WSC_Blood_T.m<br>
+ 2.	Load file: 
+`/Volumes/Macintosh HD 2/Sleep/PLM/DataFiles/ ll_available_WSC_with_patids_testdates_and_priority-ling1-jl-6.xls`
+ 
+Iron, transferrin, and ferritin measures from (2) populate this table using (1). 
+Fields of interest include PTSDF (diagnosis of PTSD is 2, 1 is control)
+
+| Field |	Type |	Description |
+| --- | --- | --- |
+| PatStudyKey |	smallint(5) unsigned |	Primary key – | 
+| Has_good_iron_sample |	BOOL, default true |	Identifies when good iron values exist |
+| Serum |	Decimal(6,3) | serum iron value |	
+| Transferrin |	Decimal(6,3) | transferrin value |	
+| Ferritin |	Decimal(6,3) | ferritin value | 	
+| TSAT |	Decimal(6,3) | transferrin saturation percentage |	
+| TIBC |	Decimal(6,3) | total iron binding coefficient |	
