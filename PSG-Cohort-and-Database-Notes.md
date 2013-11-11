@@ -25,11 +25,11 @@ The study information table contains metadata on each study conducted.  It is pr
         database</li>
 </ol>
 Fields
-(PatID, VARCHAR(5)) – ACA
-        _A unique identifier for each patient_
-(StudyNum, TINYINT(3) Unsigned) – 1,2,…M; 
-       _The ordinal study for the patient (1st, 2nd, 3rd, etc.)_
-(PatStudyKey, SMALLINT UNSIGNED NOT NULL AUTO INCREMENT) – 1,…M
+>(PatID, VARCHAR(5)) – ACA<br>
+        _A unique identifier for each patient_<br>
+(StudyNum, TINYINT(3) Unsigned) – 1,2,…M; <br>
+       _The ordinal study for the patient (1st, 2nd, 3rd, etc.)_<br>
+(PatStudyKey, SMALLINT UNSIGNED NOT NULL AUTO INCREMENT) – 1,…M<br>
        _PRIMARY KEY for each patient based on their Patient ID and their _
       _visit/study number_
 
