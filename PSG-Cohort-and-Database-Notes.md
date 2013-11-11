@@ -163,12 +163,13 @@ Fields of interest include PTSDF (diagnosis of PTSD is 2, 1 is control)
 # Posttraumatic Stress Disorder
 Owner: Steven Woodward
 Filetypes: 
-1. .DAT -> codas formatted 16 channel psg data
-	2. .cal -> calibration files for the data set
-	3. .stg -> staging data
-Synthesized Files:
- 1.	.EDF <->.DAT, .cal, and .stg were used to create .EDF
- 2.	.STA  .stg converted to .STA format
+1. .DAT -> codas formatted 16 channel psg data <br>
+	2. .cal -> calibration files for the data set<br>
+	3. .stg -> staging data<br>
+
+Synthesized Files:<br>
+ 1.	.EDF <->.DAT, .cal, and .stg were used to create .EDF<br>
+ 2.	.STA  .stg converted to .STA format<br>
 
 There is a bug in PTSD/convertDAT2EDF_v2/stg2sta.m, which causes some epochs to be labeled as NaN.  This can be seen in aca2.stg->aca2.sta near epoch 100 and for the final 4-5 epochs. 
 
