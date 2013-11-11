@@ -70,29 +70,30 @@ The staging table holds statistical information derived from .STA files
 
 ________________________________________
 
-{DetectorInfo_T}
+# {DetectorInfo_T}
 
 Provides baseline detector information as found in detection.inf file.  Essentially an import of the detection.inf file that can be used as a base reference for Detection_Label_T table configurations.  Also keeps track of various configurations used for the event class by way of the configID field
 
-Source
+## Source
 (1)	auxiliary/create_DetectorInfo_T.m
-Input
+## Input
 (1)	directory of detection.inf file
 (2)	DBname,DBuser,DBpassword
-Output
+## Output
 (1)	Detector_Info_T table with following fields 
 
-Field	Type	Description
-DetectorID	Tinyint(3) unsigned	Primary key – distinguishes from other detectors with same label
-DetectorFilename   	varchar(50)	MATLAB filename for this detector
-DetectorLabel	Varchar(50)	String name of the detector
-ConfigID	Tinyint(3) unsigned	ID to distinguish between multiple parameter configurations of the same detector
-ConfigChannelLabels	tinyblob	Cell names of the PSG channels used for detecting events with ConfigID
-ConfigParamStruct	tinyblob	Parameter structure containing the configurable parameter fields and associated values for the unique ConfigID.
-ConfigChannelCount 	tinyint(1) unsigned	Number of source channels used by this detector
-ConfigParamCount	tinyint(2) unsigned	Number of configurable detector parameters.
-OutputParamCount	tinyint(2) unsigned	Number of parameters output by this detector
-OutputParamLabels	tinyblob	Cell of parameter field names that are output by this detector
+| Field |	Type |	Description |
+| --- | --- | --- |
+| DetectorID |	Tinyint(3) unsigned |	Primary key – distinguishes from other detectors with same label |
+| DetectorFilename |  	varchar(50) |	MATLAB filename for this detector |
+| DetectorLabel	| Varchar(50) |	String name of the detector |
+| ConfigID |	Tinyint(3) unsigned |	ID to distinguish between multiple parameter configurations of the same detector |
+| ConfigChannelLabels |	tinyblob |	Cell names of the PSG channels used for detecting events with ConfigID |
+| ConfigParamStruct |	tinyblob |	Parameter structure containing the configurable parameter fields and associated values for the unique ConfigID. |
+| ConfigChannelCount | 	tinyint(1) unsigned |	Number of source channels used by this detector |
+| ConfigParamCount |	tinyint(2) unsigned |	Number of configurable detector parameters. |
+| OutputParamCount |	tinyint(2) unsigned |	Number of parameters output by this detector |
+| OutputParamLabels |	tinyblob |	Cell of parameter field names that are output by this detector |
 
 
 ({Detection.inf Header Fields}, NOT NULL VARCHAR(35)
