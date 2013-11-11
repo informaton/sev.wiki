@@ -7,7 +7,9 @@ Instructions for downloading **_[mym](#mym)_** are directly below.
 
 # <a name="mym"></a>mym Installation
 
-1.  Download [mym](http://bote.wikidot.com/mysql-install)
+1.  Download [mym](http://sourceforge.net/projects/mym/) from the source forge site.
+
+Alternatively, instructions can be followed from http://bote.wikidot.com/mysql-install
 Windows users: Click on the link to download mYm and the Windows .msi setup file. This will be mym version 1.0.8, not the latest version.
 
 2.  Setup MATLAB compiler to compile mym.
