@@ -18,10 +18,12 @@ Note: Macintosh users may need to make the following changes if mex does not wor
 references to g++-4.2 and gcc-4.2 to just be g++ and gcc
 
 3. mex compile the mym library
+
   _Option 1_
-  - mex -I/Volumes/Server HD/usr/local/mysql/include -L/Volumes/Server HD/usr/local/mysql/lib -lz -lmysqlclient mym.cpp
+ - mex -I/Volumes/Server HD/usr/local/mysql/include -L/Volumes/Server HD/usr/local/mysql/lib -lz -lmysqlclient mym.cpp
+
   _Option 2_ (If Option 1 fails)
-  - mex -I/usr/local/mysql/include -L/usr/local/mysql/lib -lz -lmysqlclient mym.cpp
+ - mex -I/usr/local/mysql/include -L/usr/local/mysql/lib -lz -lmysqlclient mym.cpp
 
 4. Copy **libmysqlclient.18.dylib** from the _mysql/lib_ directory to a directory in MATLAB's search path
 
