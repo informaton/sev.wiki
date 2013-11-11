@@ -39,5 +39,4 @@ Fields
 | PatID |	varchar(5)	| Alpha numeric patient identifier (e.g. A0001) |
 | StudyNum	| Tinyint(3)	| Study number associated with patid, provided by WSC |
 | VisitSequence |	Tinyint(3) | 	Ordinal number for each patid – helpful to identify first, second, third, etc. study that we have of the same patid since studynum is not consistent as we do not have all studies and not all studynum’s are associated with a psg-visit. |
-| Montage_suite |	ENUM |	Description of the recording montage suite used for the PSG collection:  {“Embla”,”Grass”,”Gamma”,”Twin”,”Woodward”,”Unknown”}
-Default is Grass |
+| Montage_suite |	ENUM |	Description of the recording montage suite used for the PSG collection:  {“Embla”,”Grass”,”Gamma”,”Twin”,”Woodward”,”Unknown”} Default is Grass |
