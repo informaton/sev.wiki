@@ -158,3 +158,20 @@ Fields of interest include PTSDF (diagnosis of PTSD is 2, 1 is control)
 | Ferritin |	Decimal(6,3) | ferritin value | 	
 | TSAT |	Decimal(6,3) | transferrin saturation percentage |	
 | TIBC |	Decimal(6,3) | total iron binding coefficient |	
+
+
+# Posttraumatic Stress Disorder
+Owner: Steven Woodward
+Filetypes: 
+1. .DAT -> codas formatted 16 channel psg data
+	2. .cal -> calibration files for the data set
+	3. .stg -> staging data
+Synthesized Files:
+ 1.	.EDF <->.DAT, .cal, and .stg were used to create .EDF
+ 2.	.STA  .stg converted to .STA format
+
+There is a bug in PTSD/convertDAT2EDF_v2/stg2sta.m, which causes some epochs to be labeled as NaN.  This can be seen in aca2.stg->aca2.sta near epoch 100 and for the final 4-5 epochs. 
+
+Source
+>Directory: PTSD/database
+File: PTSD_DB_and_T_setup.m
