@@ -58,3 +58,6 @@ Pick a root password and a Windows Service Name. Choose Standard System Account.
 
 ## <a name="macosx"></a>Mac OS X
 
+## Troubleshooting
+
+Ensure the MySQL server is running on your computer (local host).
