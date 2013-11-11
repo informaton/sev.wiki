@@ -97,8 +97,8 @@ Provides baseline detector information as found in detection.inf file.  Essentia
 --
 
 
-| Field |	Type |	Examples | Description |
-| --- | --- | --- |
+| Field | Type |	Examples | Description |
+| --- | --- | --- | --- |
 | Matlab_filename | TEXT | ‘ocular_kupfer’,’spindle_ferrareli’ | Name of the detector that was used in generating data |
 | Label | TEXT |  ‘ocular_kupfer’,’spindle_ferrareli’ | Name of the detector that was used in generating data |
 | NumberOfParameters | TINYINT | 0,1,2,3…N | Number of parameters that can be adjusted by this detector |
