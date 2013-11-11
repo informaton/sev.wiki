@@ -96,6 +96,7 @@ Provides baseline detector information as found in detection.inf file.  Essentia
 `Matlab_filename   Label Number_of_channels_required Dialog_name Batch_mode_score`
 --
 
+
 | Field |	Type |	Examples | Description |
 | --- | --- | --- |
 | Matlab_filename | TEXT | ‘ocular_kupfer’,’spindle_ferrareli’ | Name of the detector that was used in generating data |
