@@ -13,8 +13,8 @@ ________________________________________
 
 The study information table contains metadata on each study conducted.  It is primarily used to provide a single identification (i.e. PRIMARY KEY) for each study conducted based on patient’s ID and their visit number.  Should be populated before diagnostics_t, and requires a directory of names containing the edf’s to populate the table from.
 
- : Source : (1) auxiliary/create_StudyInfo_T.m<br>
- : Input : (1) Pathname of .EDF files<br> 
+;Source: (1) auxiliary/create_StudyInfo_T.m<br>
+;Input: (1) Pathname of .EDF files<br> 
 (2) DBname, DBuser, DBpassword<br>
 Output<br>
 	 (1) Study Information (below) fields go into StudyInfo_T table of DBname 
