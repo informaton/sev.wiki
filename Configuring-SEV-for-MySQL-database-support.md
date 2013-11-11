@@ -1,4 +1,4 @@
-Advanced SEV features support MySQL database interactions.  Users wishing to utilize this must install MySQL and the MATLAB/MySQL driver **_mym__**.  Both are available for free.  
+Advanced SEV features support MySQL database interactions.  Users wishing to utilize this must install MySQL and the MATLAB/MySQL driver **_mym_**.  Both are available for free.  
 
 Instructions for downloading and installing Apache's MySQL server are provided below for [Mac OS X](#macosx) and [Windows](#windows) operating system. 
 
