@@ -176,3 +176,43 @@ There is a bug in PTSD/convertDAT2EDF_v2/stg2sta.m, which causes some epochs to 
 Source
 >Directory: PTSD/database<br>
 >File: PTSD_DB_and_T_setup.m
+
+
+________________________________________
+# [PTSD_DB]
+
+Source file: 
+>(1)	PTSD/database/build_WSC_DB.m
+
+User: PTSD_user<br>
+Password: PTSD_password
+
+________________________________________
+# {Diagnostics_T}
+source file(s): <br>
+ 1.	Database/create_PTSD_Diagnostics_T.m<br>
+ 2.	Database/PTSD_diagnostics.txt <->  MASTER small.xls
+
+The information from the tab-delimited source file (2) is loaded into the table using the source .m file (1).  The header field SUBCODE is changed to PatID in the database to ease compatibility with other database queries across cohorts. 
+Fields of interest include PTSDF (diagnosis of PTSD is 2, 1 is control)
+________________________________________
+# {StageStats_T}
+
+Stage Statistics using Staging_T table template, from auxiliary directory
+
+Source file(s)<br>
+ 1.	PTSD/Database/create_PTSD_StageStats_T.m<br>
+ 2.	Reference Table: auxiliary/create_StageStats_T.m
+
+
+________________________________________
+
+# {DetectorInfo_T}
+
+Detection Information table based on DetectorInfoInformation concerning method configurations for events that were generated.  Can be used as a unique table for comparison of generated output that is loaded into a table and you only want one unique key to identify it
+
+Source file(s) <br>
+ 1.	PTSD/create_WSC_DetectorInfo_T.m<br>
+Input<br>
+ 2. directory of detection.inf file<br>
+ 3.	DBname,DBuser,DBpassword<br>
