@@ -10,7 +10,7 @@ Instructions for downloading **_[mym](#mym)_** are directly below.
 **_mym_** is a MATLAB-MySQL connector.
 
 1. Download [mym](http://sourceforge.net/projects/mym/) from the source forge site.
-Alternatively, Windows users can follow instructions on http://bote.wikidot.com/mysql-install and download [Windows mym .msi setup file](http://kspace.cdvp.dcu.ie/public/mym.zip). This will be mym version 1.0.8, not the latest version.
+Windows users can alternatively follow instructions on http://bote.wikidot.com/mysql-install and download [Windows mym .msi setup file](http://kspace.cdvp.dcu.ie/public/mym.zip). This will be mym version 1.0.8, not the latest version.
 
 2. Setup MATLAB compiler to compile mym.
 MATLAB's mex compiler requires a C/C++ compiler on the operating system.  These C/C++ compilers are freely available for Linux, Mac OS X, and Windows operating systems.
@@ -22,9 +22,8 @@ references to g++-4.2 and gcc-4.2 to just be g++ and gcc
   - mex -I/Volumes/Server HD/usr/local/mysql/include -L/Volumes/Server HD/usr/local/mysql/lib -lz -lmysqlclient mym.cpp
   _Option 2_ (If Option 1 fails)
   - mex -I/usr/local/mysql/include -L/usr/local/mysql/lib -lz -lmysqlclient mym.cpp
+
 4. Copy **libmysqlclient.18.dylib** from the _mysql/lib_ directory to a directory in MATLAB's search path
-
-
 
 # MySQL Installation
 
@@ -56,5 +55,4 @@ Open the installer file and follow the dialog boxes.
 Pick a root password and a Windows Service Name. Choose Standard System Account.
 
 ## <a name="macosx"></a>Mac OS X
-
 
