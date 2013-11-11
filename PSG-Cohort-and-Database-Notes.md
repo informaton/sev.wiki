@@ -70,4 +70,49 @@ The staging table holds statistical information derived from .STA files
 
 ________________________________________
 
+{DetectorInfo_T}
+
+Provides baseline detector information as found in detection.inf file.  Essentially an import of the detection.inf file that can be used as a base reference for Detection_Label_T table configurations.  Also keeps track of various configurations used for the event class by way of the configID field
+
+Source
+(1)	auxiliary/create_DetectorInfo_T.m
+Input
+(1)	directory of detection.inf file
+(2)	DBname,DBuser,DBpassword
+Output
+(1)	Detector_Info_T table with following fields 
+
+Field	Type	Description
+DetectorID	Tinyint(3) unsigned	Primary key – distinguishes from other detectors with same label
+DetectorFilename   	varchar(50)	MATLAB filename for this detector
+DetectorLabel	Varchar(50)	String name of the detector
+ConfigID	Tinyint(3) unsigned	ID to distinguish between multiple parameter configurations of the same detector
+ConfigChannelLabels	tinyblob	Cell names of the PSG channels used for detecting events with ConfigID
+ConfigParamStruct	tinyblob	Parameter structure containing the configurable parameter fields and associated values for the unique ConfigID.
+ConfigChannelCount 	tinyint(1) unsigned	Number of source channels used by this detector
+ConfigParamCount	tinyint(2) unsigned	Number of configurable detector parameters.
+OutputParamCount	tinyint(2) unsigned	Number of parameters output by this detector
+OutputParamLabels	tinyblob	Cell of parameter field names that are output by this detector
+
+
+({Detection.inf Header Fields}, NOT NULL VARCHAR(35)
+---example detection.inf header line---
+#Matlab_filename   Label Number_of_channels_required Dialog_name Batch_mode_score
+--
+(Matlab_filename, TEXT) – ‘ocular_kupfer’,’spindle_ferrareli’
+	Name of the detector that was used in generating data
+(Label, TEXT) – ‘ocular_kupfer’,’spindle_ferrareli’
+	Name of the detector that was used in generating data
+----end of examples----
+(NumberOfParameters, TINYINT) – 0,1,2,3…N 
+	Number of parameters that can be adjusted by this detector
+(ParameterLabels,TEXT) – ‘NULL’,’threshold1’,….
+	Names of the parameters that can be adjusted; separated by semicolon
+(Type, TEXT) – ‘ocular’,’spindle’,’artifact’
+	Identifier of the method used for the generated detection
+ (DetectorID, INTEGER) – 1,2,…M
+	Primary key
+
+________________________________________
+
 
