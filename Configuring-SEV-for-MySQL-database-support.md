@@ -31,11 +31,10 @@ references to g++-4.2 and gcc-4.2 to just be g++ and gcc
 
 # MySQL Installation
 
-## <a name="macosx"></a>Mac OS X
 To Install MySQL on MacOSX with MATLAB interface
 
 1.  Download and install MySQL
-2.  Download and install [mym](http://bote.wikidot.com/mysql-install) (Matlab interface kit for MySQL)
+2.  Download and install **_[mym](#mym)_**, the MATLAB interface driver for MySQL
 
 ## <a name="windows"></a>Windows 
 
@@ -57,3 +56,5 @@ Open the installer file and follow the dialog boxes.
 * No advanced options
 
 Pick a root password and a Windows Service Name. Choose Standard System Account.
+
+## <a name="macosx"></a>Mac OS X
