@@ -1,4 +1,4 @@
-Syntax Legend:
+Syntax Legend:`br`
 _**PSG Cohort**_
 **[DATABASE NAME_DB]**
 **{Table Name_T}**
