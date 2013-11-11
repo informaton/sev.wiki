@@ -34,6 +34,7 @@ Fields
       _visit/study number_
 
 | Field	| Type	| Description |
+| --- | --- | --- |
 | PatStudyKey	| smallint(5) unsigned |	Primary key – | 
 | PatID |	varchar(5)	| Alpha numeric patient identifier (e.g. A0001) |
 | StudyNum	| Tinyint(3)	| Study number associated with patid, provided by WSC |
