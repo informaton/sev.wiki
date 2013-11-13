@@ -73,12 +73,18 @@ The MySQL database must be running before any database functionality can be used
 ## Mac OS X
 
 Mac OS X users access MySQL start-up preferences from the System Preferences panel.  
+
 1. Click on the apple in the top left corner of the desktop
-2. Select <b>System Preferences</b>
-3. Select <b>MySQL</b> from the <b>Other</b> category in the System Preferences home window.
-4. If MySQL is not running, click <b>Start MySQL Server</b>
-5. Check the box <i>Automatically Start MySQL Server on Startup</i> to have MySQL start automatically on startup.
-6. Close the System Preferences panel.
+
+1. Select <b>System Preferences</b>
+
+1. Select <b>MySQL</b> from the <b>Other</b> category in the System Preferences home window.
+
+1. If MySQL is not running, click <b>Start MySQL Server</b>
+
+1. Check the box <i>Automatically Start MySQL Server on Startup</i> to have MySQL start automatically on startup.
+
+1. Close the System Preferences panel.
 
 # Test your setup
 
