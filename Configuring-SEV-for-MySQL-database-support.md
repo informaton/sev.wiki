@@ -56,7 +56,14 @@ Open the installer file and follow the dialog boxes.
 * Port number 3306
 * No advanced options
 
-Pick a root password and a Windows Service Name. Choose Standard System Account.
+Pick a root password (like '1234', we will change it immediately) and a Windows Service Name (it defaulted to my username). Choose Standard System Account.
+
+To remove password, connect to mysql as user root (use one of the two following methods)
+
+    login as root and start mysql using mysql -p, enter current root password<br>
+    login as self and start mysql using mysql -u root -p, enter current root password
+>mysql> set password = password('');
+
 
 ## <a name="macosx"></a>Mac OS X
 
