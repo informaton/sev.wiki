@@ -4,7 +4,6 @@ Instructions for downloading and installing Apache's MySQL server are provided b
 
 Instructions for downloading **_[mym](#mym)_** are directly below.
 
-
 # <a name="mym"></a>mym Installation
 
 **_mym_** is a MATLAB-MySQL connector.
@@ -26,6 +25,9 @@ references to g++-4.2 and gcc-4.2 to just be g++ and gcc
  - mex -I/usr/local/mysql/include -L/usr/local/mysql/lib -lz -lmysqlclient mym.cpp
 
 4. Copy **libmysqlclient.18.dylib** from the _mysql/lib_ directory to a directory in MATLAB's search path
+
+Note: The directory containing mym.m must be in MATLAB's search path.  Instruction to add a folder to MATLAB's path can be found at http://www.mathworks.com/help/matlab/ref/addpath.html
+It is also possible to add a path using the correct selection from MATLAB's menubar.
 
 # MySQL Installation
 
@@ -58,6 +60,25 @@ Pick a root password and a Windows Service Name. Choose Standard System Account.
 
 ## <a name="macosx"></a>Mac OS X
 
-## Troubleshooting
+# Starting MySQL server
 
-Ensure the MySQL server is running on your computer (local host).
+The MySQL database must be running before any database functionality can be used.  A good solution is to ensure that MySQL is configured to start up during your operating system's boot-up process.  
+
+## Windows
+
+* To start MySQL server after installation: http://dev.mysql.com/doc/refman/5.1/en/windows-server-first-start.html
+
+* To configure MySQL to startup with Windows as a service: http://dev.mysql.com/doc/refman/5.1/en/windows-start-service.html
+
+## Mac OS X
+
+Mac OS X users access MySQL start-up preferences from the System Preferences panel.  
+1. Click on the apple in the top left corner of the desktop
+2. Select <b>System Preferences</b>
+3. Select <b>MySQL</b> from the <b>Other</b> category in the System Preferences home window.
+4. If MySQL is not running, click <b>Start MySQL Server</b>
+5. Check the box <i>Automatically Start MySQL Server on Startup</i> to have MySQL start automatically on startup.
+6. Close the System Preferences panel.
+
+# Test your setup
+
