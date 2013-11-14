@@ -47,6 +47,13 @@ You can bypass signing up for an Oracle account by clicking, "No thanks, just st
 
 Open the installer file and follow the dialog boxes.
 
+### Minimum Installation choice
+The following configuration is for users who only want to use MySQL with SEV on their own system.
+
+* Server Only
+* Uncheck TCP/IP support
+* MySQL Server Configuration root password: <b>root</b>
+
 ### Jason's install choices:
 * Developer Default
 * Everything checked except for Visual Studio 2008, 2010, 2012
