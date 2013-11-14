@@ -51,8 +51,9 @@ Open the installer file and follow the dialog boxes.
 ### Minimum Installation choice
 The following configuration is for users who only want to use MySQL with SEV on their own system.
 
-* Server Only
-* Uncheck TCP/IP support
+* Installation: Setup type: Server Only
+* Configuration: Config Type: select Development
+* Configuration: Uncheck TCP/IP support
 * MySQL Server Configuration root password: <b>root</b>
 
 ### Jason's install choices:
