@@ -35,6 +35,8 @@ To Install MySQL on MacOSX with MATLAB interface
 
 Download and install [MySQL](http://dev.mysql.com/downloads/)
 
+Note: <b>You can bypass signing up for an Oracle account by clicking, "No thanks, just start my download" at the bottom.</b>
+
 Configuration notes can be found at http://bote.wikidot.com/mysql-install
 
 ## <a name="windows"></a>Windows 
@@ -43,8 +45,6 @@ Windows users should use http://dev.mysql.com/downloads/windows/
 
 Click on the first link, "MySQL Installer."
 Download the version that best fits your system (in my case, it was the 32-bit installer).
-
-<b>You can bypass signing up for an Oracle account by clicking, "No thanks, just start my download" at the bottom.</b>
 
 Open the installer file and follow the dialog boxes.
 
