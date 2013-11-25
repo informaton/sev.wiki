@@ -9,13 +9,12 @@ Instructions for downloading **_[mym](#mym)_** are directly below.
 **_mym_** is a MATLAB-MySQL connector.
 
 1. Download [mym](http://sourceforge.net/projects/mym/) from the source forge site.
-Windows users can go to the Github [repository](https://github.com/datajoint/mym)https://github.com/datajoint/mym
+Windows users can go to the Github [repository](https://github.com/datajoint/mym)
 
 2. Setup MATLAB compiler to compile mym.
 MATLAB's mex compiler requires a C/C++ compiler on the operating system.  These C/C++ compilers are freely available for Linux, Mac OS X, and Windows operating systems.
 Note: Macintosh users may need to make the following changes if mex does not work correctly within MATLAB: change the /Applications/MATLAB_R2011b.app/bin/mexopts.sh 
 references to g++-4.2 and gcc-4.2 to just be g++ and gcc
-
 For Windows users who downloaded the Github repository, type "mymSetup" in MATLAB. This will automatically cleanup duplicate versions of mym and compile the mym library.
 
 3. mex compile the mym library
