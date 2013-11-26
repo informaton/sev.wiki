@@ -60,15 +60,14 @@ The following configuration is for users who only want to use MySQL with SEV on 
 * MySQL Server Configuration root password: <b>root</b>
 
 ### Jason's install choices:
-* Developer Default
-* Everything checked except for Visual Studio 2008, 2010, 2012
+* Server Only
 
 ### Jason's MySQL Server Configuration
 * Development Machine
 * Port number 3306
 * No advanced options
 
-Pick a root password (like '1234', we will change it immediately) and a Windows Service Name (it defaulted to my username). Choose Standard System Account.
+Pick a root password (like '1234', we will change it immediately). Choose Standard System Account.
 
 To remove password, connect to mysql as user root (use one of the two following methods)
 
