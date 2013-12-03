@@ -121,4 +121,39 @@ Ensures that every column has a value.
 
 AUTO_INCREMENT
 Causes MySQL to set a unique value for this column in every row. We don't have control over the value that this column will take, but this does make every row unique, and thus you can use this column as a KEY to search for indices.
+
+Here is another table created by the _create_diagnostics_T.m_ function.
+
+
+  Field                 Type                   Null   Key   Default   Extra 
+ +-------------------+ +--------------------+ +----+ +---+ +-------+ +-----+
+  PatStudyKey           smallint(5) unsigned   NO     PRI                   
+  Stage                 varchar(2)             NO     PRI   7               
+  Cycle                 tinyint(3) unsigned    NO     PRI   0               
+  Duration_sec          smallint(6)            YES          0               
+  Count                 smallint(6)            YES          0               
+  Pct_study             decimal(4,2)           YES          0.00            
+  Pct_sleep             decimal(4,2)           YES          0.00            
+  Fragmentation_count   smallint(6)            YES          0               
+
+Here you can see examples of the NULL, KEY, and DEFAULT fields.
+
+## Adding data to a table
+
+To add data to a table, use the INSERT command. Let's populate our _books_ table.
+
+>INSERT INTO books (author, title, type, year)
+  VALUES('Mark Twain', 'The Adventures of Tom Sawyer', 'Fiction', '1876')
+>INSERT INTO books (author, title, type, year)
+  VALUES ('Charles Darwin', 'Origin of Species', 'Non-Fiction', '1856')
+
+and so on.
+
+The first part of the command, INSERT INTO books, tells MySQL where to insert the following data. Then, within parentheses, the four column names are listed, all separated by commas. This tells MySQL that these are the fields into which the data is to be inserted.
+
+The second line of each INSERT command contains the keyword VALUES followed by four values (strings in this case), separated by commas. The number of columns must match the number of data items. If you accidentally listed the columns in a different order from the data, the data would go in the wrong columns.
+
+Deleting a table
+
+You can delete a column or table by using the DROP command.
 Some of the material in this page comes from Robin Nixon, "Learning PHP, MySQL & JavaScript", O'Reilly, 2009.
