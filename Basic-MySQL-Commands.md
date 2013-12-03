@@ -77,5 +77,48 @@ Then issue a command like this:
                 ', KEY (DetectorID)',...  
                 ', PRIMARY KEY (PatStudyKey,DetectorID,Start_sample))']);  
 
+To check if your new table has been created, type:
+>DESCRIBE classics;
 
+The following should pop up for the first example:
+
+  Field    Type           Null   Key   Default   Extra   
+ +------+ +------------+ +----+ +---+ +-------+ +-----+  
+  author   varchar(128)   YES                            
+  title    varchar(128)   YES                            
+  type     varchar(16)    YES                            
+  year     char(4)        YES                            
+
+Here is what each column in that output is describing:
+
+Field
+The name of each field or column within a table
+
+Type
+The type of data being stored in the field
+
+Null
+Whether a field is allowed to contain a value of NULL
+
+Key
+MySQL supports keys, which are quick ways to look up and search for data. The Key heading shows what type of key (if any).
+
+Default
+The default value that will be assigned to the field if no value is specified when a new row is created
+
+Extra
+Additional information, such as whether a field is set to auto-increment.
+
+We will not get into various data types, but they are pretty self-explanatory, except for BLOB, which stands for Binary Large OBject. The number (n) in parentheses after a data type signifies the number of bytes used.
+
+In the second example, there are some characteristics and data types that are useful.
+
+INT UNSIGNED 
+Unsigned integer, i.e. an integer from 0 to over 4 billion. A signed integer has a range of about -2 billion to 2 billion.
+
+NOT NULL
+Ensures that every column has a value.
+
+AUTO_INCREMENT
+Causes MySQL to set a unique value for this column in every row. We don't have control over the value that this column will take, but this does make every row unique, and thus you can use this column as a KEY to search for indices.
 Some of the material in this page comes from Robin Nixon, "Learning PHP, MySQL & JavaScript", O'Reilly, 2009.
