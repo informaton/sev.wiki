@@ -22,5 +22,32 @@ Common commands
 
 Before we start, note that typically, MySQL commands end with a semicolon. In the mYm MATLAB interface, you don't have to do this, but you can issue multiple commands separated with semicolons to execute them as a batch.
 
+SQL commands and keywords are not case-sensitive, therefore CREATE, create, and cReAtE all mean the same thing. The recommended style is to use UPPERCASE.
+
+Table names are case-sensitive on Linux and Mac OS X, but not so for Windows. Therefore, it is recommended to use lowercase for tables.
+
+Creating a database
+
+Let's create a database called _books_.
+>CREATE DATABASE books;
+
+After creating the database, we want to work with it:
+
+>USE books;
+
+We should see the message "Database changed".
+
+Creating users
+
+Creating a user gives the database administrator power to restrict permissions on what can be done to which database. It is done by issuing the GRANT command, which takes the following form:
+
+>GRANT PRIVILEGES ON database.object TO 'username@hostname' IDENTIFIED BY 'password';
+
+Examples:
+
+>mym(['GRANT ALL ON ',dbStruct.name,'.* TO ''',dbStruct.user,'''@''localhost'' IDENTIFIED BY ''',dbStruct.password,'''']);
+>GRANT ALL ON books.* TO bookworm@localhost IDENTIFIED BY bookpass;
+
+So what this does is create a user "bookworm" who can access the _books_ database and all its objects using the password _bookpass_. If we wanted to restrict bookworm's access to just one object in books, then we would put books.object instead of an asterisk. We can also omit "localhost" because it is the default hostname.
 
 Some of the material in this page comes from Robin Nixon, "Learning PHP, MySQL & JavaScript", O'Reilly, 2009.
