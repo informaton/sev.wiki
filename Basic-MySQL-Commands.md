@@ -156,4 +156,19 @@ The second line of each INSERT command contains the keyword VALUES followed by f
 Deleting a table
 
 You can delete a column or table by using the DROP command.
+
+Querying a MySQL database
+
+SELECT
+
+The SELECT command extracts data from a table. 
+
+Syntax:
+SELECT something FROM tablename
+
+If "something" is a * (asterisk), it will select all columns. But you can select only some columns.
+
+SELECT author, title FROM books;
+
+
 Some of the material in this page comes from Robin Nixon, "Learning PHP, MySQL & JavaScript", O'Reilly, 2009.
