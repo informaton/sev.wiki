@@ -170,5 +170,5 @@ If "something" is a * (asterisk), it will select all columns. But you can select
 
 SELECT author, title FROM books;
 
-
+SELECT COUNT can be us
 Some of the material in this page comes from Robin Nixon, "Learning PHP, MySQL & JavaScript", O'Reilly, 2009.
