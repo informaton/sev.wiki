@@ -166,7 +166,7 @@ The SELECT command extracts data from a table.
 Syntax:
 >SELECT something FROM tablename
 
-If "something" is a * (asterisk), it will select all columns. But you can select only some columns.
+If "something" is a * (asterisk), it will select all columns. You can also select only certain columns by specifying them and separating them by commas.
 
 >SELECT author, title FROM books;
 
