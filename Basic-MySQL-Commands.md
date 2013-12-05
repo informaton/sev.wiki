@@ -157,18 +157,28 @@ Deleting a table
 
 You can delete a column or table by using the DROP command.
 
-Querying a MySQL database
+## Querying a MySQL database
 
-SELECT
+*SELECT*
 
 The SELECT command extracts data from a table. 
 
 Syntax:
-SELECT something FROM tablename
+>SELECT something FROM tablename
 
 If "something" is a * (asterisk), it will select all columns. But you can select only some columns.
 
-SELECT author, title FROM books;
+>SELECT author, title FROM books;
 
-SELECT COUNT can be us
+SELECT COUNT will return the number of rows in a table that have a value for the queried field. For example,
+
+>SELECT COUNT(*) FROM table1;
+
+will return the number of rows in table1.
+
+>SELECT COUNT(COMMENT1) FROM table1;
+
+will return the number of rows that contain a value in the field COMMENT1.
+
+
 Some of the material in this page comes from Robin Nixon, "Learning PHP, MySQL & JavaScript", O'Reilly, 2009.
