@@ -153,7 +153,7 @@ The first part of the command, INSERT INTO books, tells MySQL where to insert th
 
 The second line of each INSERT command contains the keyword VALUES followed by four values (strings in this case), separated by commas. The number of columns must match the number of data items. If you accidentally listed the columns in a different order from the data, the data would go in the wrong columns.
 
-Deleting a table
+*Deleting a table*
 
 You can delete a column or table by using the DROP command.
 
@@ -182,30 +182,29 @@ will return the number of rows that contain a value in the field COMMENT1.
 
 SELECT DISTINCT will return entries that are distinct. That is, it will weed out multiple entries when they contain the same data.
 
-SELECT DISTINCT author FROM books;
-
-WHERE
+>SELECT DISTINCT author FROM books;
 
 WHERE is probably the most important query keyword. It will return queries where a certain expression is true.
 
->SELECT author,title FROM books WHERE author="Mark Twain";
->mym('SELECT * FROM diagnostics_t WHERE bmi>25')
+>SELECT author,title FROM books WHERE author="Mark Twain";  
+>mym('SELECT * FROM diagnostics_t WHERE bmi>25')  
 
 You can also use partial matches for searches using LIKE and %. 
 
->SELECT author, title FROM books WHERE author LIKE "Charles%";
->SELECT author,title FROM books WHERE title LIKE "%Species";
->SELECT author,title FROM books WHERE title LIKE "%and%";
+>SELECT author, title FROM books WHERE author LIKE "Charles%";  
+>SELECT author,title FROM books WHERE title LIKE "%Species";  
+>SELECT author,title FROM books WHERE title LIKE "%and%";  
 
 LIMIT allows you to choose how many rows to return in a query and where in the table to start returning them. 
 
->SELECT author,title FROM books LIMIT 3;
+>SELECT author,title FROM books LIMIT 3;    
 >SELECT author,title FROM books LIMIT 1,2;
 
 The first command will return the first three entries from the top of the table. The second will skip 1 entry, and then return two rows (i.e., it will return the 2nd and 3rd entries).
 
 ORDER BY sorts returned results by one or more fields in ascending or descending order.
 
-SELECT * FROM books ORDER BY author;
-SELECT * FROM diagnostics_t ORDER BY date DESC;
+>SELECT * FROM books ORDER BY author;  
+>SELECT * FROM diagnostics_t ORDER BY date DESC;
+
 Some of the material in this page comes from Robin Nixon, "Learning PHP, MySQL & JavaScript", O'Reilly, 2009.
