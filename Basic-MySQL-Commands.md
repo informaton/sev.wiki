@@ -180,5 +180,32 @@ will return the number of rows in table1.
 
 will return the number of rows that contain a value in the field COMMENT1.
 
+SELECT DISTINCT will return entries that are distinct. That is, it will weed out multiple entries when they contain the same data.
 
+SELECT DISTINCT author FROM books;
+
+WHERE
+
+WHERE is probably the most important query keyword. It will return queries where a certain expression is true.
+
+>SELECT author,title FROM books WHERE author="Mark Twain";
+>mym('SELECT * FROM diagnostics_t WHERE bmi>25')
+
+You can also use partial matches for searches using LIKE and %. 
+
+>SELECT author, title FROM books WHERE author LIKE "Charles%";
+>SELECT author,title FROM books WHERE title LIKE "%Species";
+>SELECT author,title FROM books WHERE title LIKE "%and%";
+
+LIMIT allows you to choose how many rows to return in a query and where in the table to start returning them. 
+
+>SELECT author,title FROM books LIMIT 3;
+>SELECT author,title FROM books LIMIT 1,2;
+
+The first command will return the first three entries from the top of the table. The second will skip 1 entry, and then return two rows (i.e., it will return the 2nd and 3rd entries).
+
+ORDER BY sorts returned results by one or more fields in ascending or descending order.
+
+SELECT * FROM books ORDER BY author;
+SELECT * FROM diagnostics_t ORDER BY date DESC;
 Some of the material in this page comes from Robin Nixon, "Learning PHP, MySQL & JavaScript", O'Reilly, 2009.
