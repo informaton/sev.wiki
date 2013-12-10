@@ -17,7 +17,8 @@ Note: Macintosh users may need to make the following changes if mex does not wor
 references to g++-4.2 and gcc-4.2 to just be g++ and gcc
 For Windows users who downloaded the Github repository, type "mymSetup" in MATLAB. This will automatically cleanup duplicate versions of mym and compile the mym library.
 
-3. mex compile the mym library
+3. The zlib package is required for compilation as well.  This can be found at http://www.zlib.net/
+4. mex compile the mym library
 
   _Option 1_
  - mex -I/Volumes/Server HD/usr/local/mysql/include -L/Volumes/Server HD/usr/local/mysql/lib -lz -lmysqlclient mym.cpp
@@ -25,7 +26,7 @@ For Windows users who downloaded the Github repository, type "mymSetup" in MATLA
   _Option 2_ (If Option 1 fails)
  - mex -I/usr/local/mysql/include -L/usr/local/mysql/lib -lz -lmysqlclient mym.cpp
 
-4. Copy **libmysqlclient.18.dylib** from the _mysql/lib_ directory to a directory in MATLAB's search path
+5. Copy **libmysqlclient.18.dylib** from the _mysql/lib_ directory to a directory in MATLAB's search path
 
 Note: The directory containing mym.m must be in MATLAB's search path.  Instruction to add a folder to MATLAB's path can be found at http://www.mathworks.com/help/matlab/ref/addpath.html
 It is also possible to add a path using the correct selection from MATLAB's menubar.
@@ -105,4 +106,3 @@ Mac OS X users access MySQL start-up preferences from the System Preferences pan
 1. Close the System Preferences panel.
 
 # Test your setup
-
