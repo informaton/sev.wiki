@@ -18,6 +18,8 @@ references to g++-4.2 and gcc-4.2 to just be g++ and gcc
 For Windows users who downloaded the Github repository, type "mymSetup" in MATLAB. This will automatically cleanup duplicate versions of mym and compile the mym library.
 
 3. The zlib package is required for compilation as well.  This can be found at http://www.zlib.net/
+Linux users can use `yum install zlib-devel` to install the RPM package.
+
 4. mex compile the mym library
 
   _Option 1_
