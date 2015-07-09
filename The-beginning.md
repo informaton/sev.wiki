@@ -108,8 +108,6 @@ Records current contents of the main display window.
 
 Default settings: outputs to /artifacts/images folder. Saves as PNG.
 
-## Links
-[[Stanford home page|http://web.stanford.edu/~hyatt4/cgi-bin/serve_file.php?fname=software_sev]]
 
 
 
