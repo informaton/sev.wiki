@@ -27,3 +27,6 @@ These links will guide you through in order.
 
 [Configuring SEV for MySQL database support](https://github.com/informaton/sev/wiki/Configuring-SEV-for-MySQL-database-support)<br>
 [PSG Cohort and Database notes](https://github.com/informaton/sev/wiki/PSG-Cohort-and-Database-Notes)
+
+## Links
+[[Stanford home page|http://web.stanford.edu/~hyatt4/cgi-bin/serve_file.php?fname=software_sev]]
