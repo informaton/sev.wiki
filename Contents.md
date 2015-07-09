@@ -1,5 +1,5 @@
 - Background
   - Start at the [beginning](The-beginning)
-  - See the external page at http://www.stanford.edu/~hyatt4/software/sev
+  - See the [[Stanford page|http://web.stanford.edu/~hyatt4/cgi-bin/serve_file.php?fname=software_sev]]
 - [[API]]
 
