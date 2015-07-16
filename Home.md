@@ -20,10 +20,6 @@ Welcome to the home page for the Stanford EEG Viewer (SEV). Here you will find i
 * [PLM Calculator](https://github.com/informaton/sev/wiki/Plm-calculator)<br>
 * [Power spectral density](https://github.com/informaton/sev/wiki/Power-spectrum)
 
-
-
-
-
 ## For developers
 
 * [Developing with SEV](https://github.com/informaton/sev/wiki/Developing-with-SEV)<br>
@@ -35,6 +31,7 @@ Welcome to the home page for the Stanford EEG Viewer (SEV). Here you will find i
 
 * [Configuring SEV for MySQL database support](https://github.com/informaton/sev/wiki/Configuring-SEV-for-MySQL-database-support)<br>
 * [PSG Cohort and Database notes](https://github.com/informaton/sev/wiki/PSG-Cohort-and-Database-Notes)
+* [[Basic MySQL Commands]]
 
 ## Links
 * [[Academic page (Stanford)|http://web.stanford.edu/~hyatt4/cgi-bin/serve_file.php?fname=software_sev]]<br>
