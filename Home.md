@@ -5,8 +5,7 @@ Welcome to the home page for the Stanford EEG Viewer (SEV). Here you will find i
 ## Getting started
 
 These links will guide you through in order.<br>
-[Contents](https://github.com/informaton/sev/wiki/Contents)<br>
-[[Initial configuration]]<br>
+[[Settings]]<br>
 [User instructions](https://github.com/informaton/sev/wiki/User-instructions)<br>
 [Loading an EDF](https://github.com/informaton/sev/wiki/loadEDF)<br>
 [Classification toolbox](https://github.com/informaton/sev/wiki/Classification-toolbox)
