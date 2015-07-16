@@ -24,6 +24,7 @@ Welcome to the home page for the Stanford EEG Viewer (SEV). Here you will find i
 * [Developing with SEV](https://github.com/informaton/sev/wiki/Developing-with-SEV)<br>
 * [M-file template for event detectors](https://github.com/informaton/sev/wiki/M-file-template-for-event-detectors)<br>
 * [M-file template for filters](https://github.com/informaton/sev/wiki/M-file-template-for-filters)
+* [[Simple API]]
 * [[API|http://web.stanford.edu/~hyatt4/software/sev_api/]]
 
 ## Database support
