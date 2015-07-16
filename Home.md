@@ -32,3 +32,4 @@ Welcome to the home page for the Stanford EEG Viewer (SEV). Here you will find i
 
 ## Links
 [[Stanford home page|http://web.stanford.edu/~hyatt4/cgi-bin/serve_file.php?fname=software_sev]]
+[[API|http://web.stanford.edu/~hyatt4/software/sev_api/]]
