@@ -4,14 +4,14 @@ Welcome to the home page for the Stanford EEG Viewer (SEV). Here you will find i
 
 ## Background
 
-[[What is SEV?]]<br>
-[[Who should use SEV?]]<br>
+* [[What is SEV?]]<br>
+* [[Who should use SEV?]]<br>
 
 ## Getting started
 
-[[Settings]]<br>
-[[View Mode]]<br>
-[[Batch Mode]]<br>
+* [[Settings]]<br>
+* [[View Mode]]<br>
+* [[Batch Mode]]<br>
 
 ## Toolboxes
 
