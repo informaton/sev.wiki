@@ -1,11 +1,8 @@
 The filter toolbox gives you a choice of several commonly used filters to be applied to one or more channels. Each individual filter has its own options. 
 
-[[Adding your own filters to the filter toolbox]]
+## [[Adding your own filters to the filter toolbox]]
 
-Filter .m files should be saved to the <i>+filter</i> directory in the SEV's root installation path.  Currently, the file name is prefixed with <i>filter_</i> and followed by the filter name.  For example, the filename containing SEV's median calculator is <i>filter_median.m</i>.  Information about the filter method must be entered in the <i>filter.inf</i> file, which can be edited with MATLAB or any text editor.  More will be said about this later.
-
-
-#Filter Prototype
+## [[Filter Prototype]]
 The SEV prototype for any MATLAB based pattern recognition classifier (i.e. an event detection algorithm) is as follows
 
 `function filtsig = <i>funcname</i>(src_index, optional_params)'
