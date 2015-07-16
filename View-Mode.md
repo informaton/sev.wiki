@@ -59,10 +59,3 @@ Exports Events to .txt, container file (.evt), PSD or FFT to .txt.
 ### Load channels
 
 Loads additional channels after loading EDF
-
-
-
-
-
-
-#  - [Batch Mode](batch_mode_instructions)
