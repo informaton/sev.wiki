@@ -4,9 +4,9 @@ The filter toolbox gives you a choice of several commonly used filters to be app
 
 There are three ways to access SEV's filter toolbox.
 
- - Toolbar:  Click the toolbox icon in the SEV's upper left toolbar.
+ - Toolbar:  Click the funnel icon in the SEV's upper left toolbar.
  - Menubar:  From SEV's main menubar, click, <b>Tools</b> -> <b>Event Toolbox</b>
- - Hotkey:  Press <Ctrl>-T on PC's or <Option>-T on Mac's.
+ - Hotkey:  Press <Ctrl>-F on PC's or <Option>-F on Mac's.
 
 
 ## [[Adding new filters to the filter toolbox]]
