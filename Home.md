@@ -10,10 +10,8 @@ Welcome to the home page for the Stanford EEG Viewer (SEV). Here you will find i
 ## Getting started
 
 [[Settings]]<br>
-[[Single Study]]<br>
-[User instructions](https://github.com/informaton/sev/wiki/User-instructions)<br>
-
-
+[[View Mode]]<br>
+[[Batch Mode]]<br>
 
 ## Toolboxes
 
@@ -24,7 +22,7 @@ Welcome to the home page for the Stanford EEG Viewer (SEV). Here you will find i
 
 ## Batch mode
 
-[Batch mode](https://github.com/informaton/sev/wiki/Batch-mode-instructions)
+
 [Loading an EDF](https://github.com/informaton/sev/wiki/loadEDF)<br>
 
 ## For developers
