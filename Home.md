@@ -14,16 +14,16 @@ Welcome to the home page for the Stanford EEG Viewer (SEV). Here you will find i
 
 ## Single Study
 
-* **Toolboxes**
+## Toolboxes
 
-[Classification toolbox](https://github.com/informaton/sev/wiki/Classification-toolbox)
+* [Classification toolbox](https://github.com/informaton/sev/wiki/Classification-toolbox)
 
-[PLM Calculator](https://github.com/informaton/sev/wiki/Plm-calculator)<br>
+* [PLM Calculator](https://github.com/informaton/sev/wiki/Plm-calculator)<br>
 
-[Power spectral density](https://github.com/informaton/sev/wiki/Power-spectrum)
+* [Power spectral density](https://github.com/informaton/sev/wiki/Power-spectrum)
 
 
-### Batch mode
+## Batch mode
 
 [Batch mode](https://github.com/informaton/sev/wiki/Batch-mode-instructions)
 [Loading an EDF](https://github.com/informaton/sev/wiki/loadEDF)<br>
