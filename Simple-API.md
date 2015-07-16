@@ -1,5 +1,3 @@
-## [Full API](http://www.stanford.edu/~hyatt4/software/sev_api/)
-
 ## Input/Output functions
 
 
