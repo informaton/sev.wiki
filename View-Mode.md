@@ -1,5 +1,3 @@
-[To get started](https://github.com/informaton/sev/wiki/The-beginning)
-
 [[Classification Toolbox]]
 
 ### Filter toolbox
