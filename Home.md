@@ -16,6 +16,7 @@ Welcome to the home page for the Stanford EEG Viewer (SEV). Here you will find i
 ## Toolboxes
 
 * [[Classification Toolbox]]
+* [[Filter Toolbox]]
 * [PLM Calculator](https://github.com/informaton/sev/wiki/Plm-calculator)<br>
 * [Power spectral density](https://github.com/informaton/sev/wiki/Power-spectrum)
 
