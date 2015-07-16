@@ -31,5 +31,5 @@ Welcome to the home page for the Stanford EEG Viewer (SEV). Here you will find i
 [PSG Cohort and Database notes](https://github.com/informaton/sev/wiki/PSG-Cohort-and-Database-Notes)
 
 ## Links
-[[Stanford home page|http://web.stanford.edu/~hyatt4/cgi-bin/serve_file.php?fname=software_sev]]
+[[Stanford home page|http://web.stanford.edu/~hyatt4/cgi-bin/serve_file.php?fname=software_sev]]<br>
 [[API|http://web.stanford.edu/~hyatt4/software/sev_api/]]
