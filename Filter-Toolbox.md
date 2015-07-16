@@ -1,6 +1,6 @@
 The filter toolbox gives you a choice of several commonly used filters to be applied to one or more channels. Each individual filter has its own options. 
 
-## [[Adding your own filters to the filter toolbox]]
+## [[Adding new filters to the filter toolbox]]
 
 ## [[Filter Prototype]]
 The SEV prototype for any MATLAB based pattern recognition classifier (i.e. an event detection algorithm) is as follows
