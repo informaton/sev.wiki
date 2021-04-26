@@ -30,7 +30,7 @@ The following menu options are available:
 - _Rename event_ – Allows you to rename the event something other than _plm_calculator_.
 - _Show histogram_ – histogram on bottom left shows counts of events divided among sleep stages
 - _Summary statistics_ – shows count statistics in tabular form: count, count/hr, duration (sec), duration index (sec/hour), pct count; all, stages 1-5
-- _Export to workspace
+- _Export to workspace_
 - _Change color_ - Select a different color for displaying the events.
 - _Parameter_ – changes parameter that labels events: median (default), rms, abs amplitude, dur sec, density, auc, low uV, high uV, HR min, HR max, HR lead, HR lag, HR delta, HR run, HR slope, none
 - _Update_ – pops up properties for PLM calculator to adjust and rerun the PLM calculator output with different parameter settings (see [Settings](#adjustable-settings)).
